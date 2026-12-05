@@ -1,0 +1,183 @@
+{
+  "accessed_at": "2026-12-05",
+  "ingredients": [
+    {
+      "inci_name": "Glycerin (and) Aqua (and) Sodium Metabisulfite (and) Larix Europaea Wood Extract (and) Glycine (and) Zinc Chloride (and) Camellia Sinensis Leaf Extract (Redensyl)",
+      "common_name": "Redensyl blend",
+      "function": "This stored row is one combined entry and was not split. The 2019 CIR assessment reports humectant and skin-conditioning functions for glycerin. Decision 2006/257/EC identifies Aqua as water and lists the function solvent. Annex V entry 9 lists sodium metabisulfite among inorganic sulphites used as preservatives. The current glossary lists the names Larix Europaea Wood Extract, Glycine, and Camellia Sinensis Leaf Extract and does not state functions for them. No function was retrieved for zinc chloride. The parenthetical name Redensyl does not establish a function for the whole mixture.",
+      "plain_language_explanation": "Seven names are stored together, followed by the trade name Redensyl. Sources cover glycerin, water, and sodium metabisulfite as separate ingredients. The larch-wood, glycine, and tea-leaf names are glossary names only. Zinc chloride has no retrieved assessment. The mixture ratio is not stated, and the separate Glycerin and Aqua rows were not changed.",
+      "safety_information": "The CIR panel concluded that glycerin is safe in the practices of use and concentration described in that assessment. Annex V limits inorganic sulphites, including sodium metabisulfite, to 0.2% as free sulphur dioxide. The Aqua inventory identifies water and is not a safety assessment. No CIR or SCCS opinion was retrieved for Larix Europaea Wood Extract, glycine, zinc chloride, or Camellia Sinensis Leaf Extract. Those limits and conclusions apply only to the named components. They do not give the ratio of this blend and they do not assess either hair product stored here. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "PubMed: Safety Assessment of Glycerin as Used in Cosmetics",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31840548/",
+          "source_type": "published_safety_assessment",
+          "notes": "PubMed record accessed 2026-12-05. Supports the glycerin component only. It does not assess the rest of this blend."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the Aqua name in this blend as water. It is not a safety assessment of the blend."
+        },
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex V, entry 9, inorganic sulphites",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex V accessed 2026-12-05. Entry 9 includes sodium metabisulfite and sets a maximum of 0.2% as free SO2. It does not give the amount in this blend or assess the other named materials."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, glossary names in the Redensyl row",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entries read were 14878 Larix Europaea Wood Extract, 11259 Glycine, and 5137 Camellia Sinensis Leaf Extract. The glossary states names only. It is not a function list or a safety assessment. Zinc chloride was not given a safety source."
+        }
+      ]
+    },
+    {
+      "inci_name": "Pisum Sativum (Pea) Sprout Extract (and) Phenoxyethanol (and) Sodium Benzoate (and) Aqua (Anagain)",
+      "common_name": "Anagain blend",
+      "function": "This stored row is one combined entry and was not split. SCCS/1575/16 treats 2-phenoxyethanol as a preservative. Annex V entry 1 lists sodium benzoate as a preservative. Decision 2006/257/EC identifies Aqua as water and lists the function solvent. The current glossary lists Pisum Sativum Sprout Extract as a name and does not state a function. The parenthetical name Anagain does not establish a function for the whole mixture.",
+      "plain_language_explanation": "The pea-sprout extract, phenoxyethanol, sodium benzoate, and water are stored as one row. Preservative sources cover phenoxyethanol and sodium benzoate only. The pea-sprout name is a glossary name without a safety opinion. The ratio is unknown. The separate Phenoxyethanol blend rows and the Aqua row were not changed.",
+      "safety_information": "SCCS/1575/16 says 2-phenoxyethanol is safe as a preservative at a maximum concentration of 1.0%, with a child margin of safety of about 50 against a minimum of 25, and it excludes non-cosmetic exposure. Annex V entry 1 limits sodium benzoate to 2.5% as acid in rinse-off products except oral products, 1.7% as acid in oral products, and 0.5% as acid in leave-on products. No safety opinion was retrieved for Pisum Sativum Sprout Extract. Those component limits do not give the ratio of this blend and do not assess either hair product. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on phenoxyethanol, SCCS/1575/16",
+          "source_url": "https://health.ec.europa.eu/publications/phenoxyethanol_en",
+          "source_type": "scientific_committee_opinion",
+          "notes": "SCCS conclusion page accessed 2026-12-05. Supports the phenoxyethanol component only. It does not assess the pea-sprout extract or the blend ratio."
+        },
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex V, entry 1, sodium benzoate",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex V accessed 2026-12-05. Supports the preservative limits for sodium benzoate. It does not give the amount in this blend."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the Aqua name in this blend as water. It does not assess the pea-sprout extract."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, Pisum Sativum Sprout Extract",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entry 21275 is the name Pisum Sativum Sprout Extract. It states no function and no safety conclusion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Propanediol (and) Aqua (and) Arginine (and) Lactic Acid (and) Glycine Soja (Soybean) Germ Extract (and) Triticum Vulgare (Wheat) Germ Extract (and) Scutellaria Baicalensis Root Extract (and) Sodium Benzoate (and) Gluconolactone (and) Calcium Gluconate (Baicapil)",
+      "common_name": "Baicapil blend",
+      "function": "This stored row is one combined entry and was not split. The 2018 CIR report defines propanediol as 1,3-propanediol and reports solvent and viscosity-decreasing functions. FDA identifies lactic acid as an alpha hydroxy acid. Annex V entry 1 lists sodium benzoate as a preservative. Decision 2006/257/EC identifies Aqua as water and lists the function solvent. The current glossary lists the names Arginine, Glycine Soja Germ Extract, Gluconolactone, and Calcium Gluconate and does not state functions. Wheat-germ extract and Scutellaria Baicalensis Root Extract were not confirmed as standalone glossary entries in the text retrieved. The parenthetical name Baicapil does not establish a function for the whole mixture.",
+      "plain_language_explanation": "Ten names are stored in one row. Component sources exist for propanediol, water, lactic acid, and sodium benzoate. Four other names are glossary names without safety opinions. The wheat-germ and Baikal-skullcap names were not matched to a standalone glossary entry in the text read for this batch. The ratio is unknown. The separate Propanediol, Lactic Acid, and Aqua rows were not changed.",
+      "safety_information": "The 2018 CIR conclusion says propanediol is safe in the practices of use and concentration in that assessment. FDA quotes a 1998 CIR conclusion for lactic acid that depends on concentration, pH, and sun protection. Annex V limits sodium benzoate as a preservative. No safety opinion was retrieved for arginine, soybean germ extract, wheat germ extract, Scutellaria Baicalensis Root Extract, gluconolactone, or calcium gluconate. None of the component conclusions gives the ratio of this blend or assesses either hair product. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: alkane diols, 13 June 2018",
+          "source_url": "https://www.cir-safety.org/sites/default/files/aldiol032018FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the propanediol component as 1,3-propanediol only. It does not assess the rest of this blend."
+        },
+        {
+          "source_title": "FDA guidance: labeling for cosmetics containing alpha hydroxy acids",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-labeling-cosmetics-containing-alpha-hydroxy-acids",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA guidance accessed 2026-12-05. Supports the lactic acid component and the quoted 1998 conditions. It does not measure lactic acid in this blend."
+        },
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex V, entry 1, sodium benzoate",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex V accessed 2026-12-05. Supports the sodium benzoate preservative limits. It does not give the amount in this blend."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the Aqua name in this blend as water. It does not assess the plant extracts."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, glossary names in the Baicapil row",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entries read were 2234 Arginine, 11289 Glycine Soja Germ Extract, 11012 Gluconolactone, and 4935 Calcium Gluconate. The glossary states names only. Wheat-germ extract and Scutellaria Baicalensis Root Extract were not confirmed as standalone entries in the text retrieved."
+        }
+      ]
+    },
+    {
+      "inci_name": "Lysolecithin (and) Sclerotium Gum (and) Xanthan Gum (and) Pullulan",
+      "common_name": "lysolecithin, sclerotium gum, xanthan gum, and pullulan blend",
+      "function": "This stored row is one combined entry and was not split. The 2020 CIR report defines lysolecithin as the hydrolysis product of lecithin and reports an emulsifying-surfactant function. The 2012 CIR report includes sclerotium gum, xanthan gum, and pullulan among microbial polysaccharide gums and reports functions that include emulsion stabilizer, film former, binder, viscosity-increasing agent, and skin-conditioning agent. Neither report gives the ratio of the four names.",
+      "plain_language_explanation": "Each gum or phospholipid has its own CIR entry. The xanthan gum conclusion also exists on the separate Xanthan Gum row, which was not changed. The 2020 report says lecithin can be isolated from animal or vegetable sources. That possibility was not used to set animal-derived status, because the source of the lysolecithin in the stored roll-on was not identified.",
+      "safety_information": "The 2020 panel concluded that lysolecithin and the other named phosphoglycerides are safe in the present practices of use and concentration described in that assessment. It also notes that lecithin may come from animal sources and that FDA does not permit cosmetic ingredients made from bovine specified risk materials. The 2012 panel concluded that sclerotium gum, xanthan gum, pullulan, and the other listed microbial gums are safe in the practices of use and concentration in that assessment. Those are component conclusions. They do not give the ratio of this blend and they do not assess the stored roll-on. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR safety assessment: lecithin and other phosphoglycerides, 2020",
+          "source_url": "https://journals.sagepub.com/doi/full/10.1177/1091581820953123",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal article accessed 2026-12-05. Supports the lysolecithin definition, the emulsifying function, the qualified conclusion, and the statement that lecithin may be animal or vegetable. It does not identify the source used in the stored roll-on or assess the gums."
+        },
+        {
+          "source_title": "CIR final report: microbial polysaccharide gums, 5 October 2012",
+          "source_url": "https://www.cir-safety.org/sites/default/files/microb092012rep.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports sclerotium gum, xanthan gum, and pullulan as separate named gums. It does not give the ratio of this blend."
+        }
+      ]
+    },
+    {
+      "inci_name": "Saccharide Isomerate",
+      "common_name": "saccharide isomerate",
+      "function": "The 2021 CIR report says saccharide isomerate is reported to function as a humectant skin-conditioning agent. That is a reported function, not a measurement of the body wash stored here.",
+      "plain_language_explanation": "CIR defines saccharide isomerate as a product of a process, so more than one stereochemistry is possible. The report says marketed materials range from about 120 to 400 daltons up to more than 1.4 million daltons. One supplier description of a plant-derived, low-molecular-weight material was not used as proof of the material in the stored body wash.",
+      "safety_information": "The panel concluded that saccharide isomerate and the six other named saccharides are safe in the present practices of use and concentration described in that assessment. It also said manufacturers should continue to limit heavy-metal impurities. The conclusion does not identify which molecular weight is used in the stored body wash, and it does not assess that wash. A supplier statement that one grade is made from corn was not used to set animal-derived status.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: saccharide isomerate and related saccharides, 24 September 2021",
+          "source_url": "https://www.cir-safety.org/sites/default/files/saccha092021FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the humectant function, the variable molecular weight, and the conclusion limited to the practices of use and concentration in the assessment. It does not identify the grade in the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Moringa Oleifera (Moringa) Leaf Extract",
+      "common_name": "moringa oleifera leaf extract",
+      "function": "Commission Implementing Decision (EU) 2025/1175 lists Moringa Oleifera Leaf Extract as glossary entry 16897. That glossary states the name and does not state a function. No cosmetic function was retrieved for this leaf extract.",
+      "plain_language_explanation": "The stored name matches the glossary name for the leaf extract, apart from the parenthetical word Moringa. A CIR report on moringa seed oil was not applied, because seed oil is a different ingredient. The glossary is a labelling list, not an authorisation list.",
+      "safety_information": "No CIR or SCCS safety opinion for Moringa Oleifera Leaf Extract was retrieved. The glossary entry does not assess irritation, concentration, or either hair product stored here. Animal-derived status remains unknown. The plant name was not used to mark the row as not animal-derived.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, Moringa Oleifera Leaf Extract",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entry 16897 is the name Moringa Oleifera Leaf Extract. It states no function and no safety conclusion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Morus Alba (Mulberry) Extract",
+      "common_name": "morus alba extract",
+      "function": "Commission Implementing Decision (EU) 2025/1175 lists Morus Alba Extract as glossary entry 16925. That glossary states the name and does not state a function. No cosmetic function was retrieved for this extract.",
+      "plain_language_explanation": "The stored name matches the glossary name Morus Alba Extract, apart from the parenthetical word Mulberry. The same glossary also lists separate leaf, fruit, bark, and root extracts. Those more specific names were not substituted for this row, because the stored name does not say which plant part was extracted.",
+      "safety_information": "No CIR or SCCS safety opinion for Morus Alba Extract was retrieved. The glossary entry does not assess irritation, concentration, or the roll-on stored here. Animal-derived status remains unknown. The plant name was not used to mark the row as not animal-derived.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, Morus Alba Extract",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entry 16925 is the name Morus Alba Extract. Separate entries exist for other plant parts. The glossary states no function and no safety conclusion."
+        }
+      ]
+    }
+  ]
+}

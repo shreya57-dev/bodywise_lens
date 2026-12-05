@@ -14,6 +14,7 @@
     "db:research:ingredients-2": "node src/scripts/researchIngredientsBatch2.js",
     "db:research:ingredients-3": "node src/scripts/researchIngredientsBatch3.js",
     "db:research:ingredients-4": "node src/scripts/researchIngredientsBatch4.js",
+    "db:research:ingredients-5": "node src/scripts/researchIngredientsBatch5.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
