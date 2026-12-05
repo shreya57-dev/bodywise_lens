@@ -1,0 +1,183 @@
+{
+  "accessed_at": "2026-12-05",
+  "ingredients": [
+    {
+      "inci_name": "Alpha Arbutin",
+      "common_name": "alpha-arbutin",
+      "function": "SCCS/1642/22 says reported functions for alpha-arbutin include antioxidant, skin bleaching, and skin conditioning. A reported function is not a safety conclusion and was not measured in either underarm product stored here.",
+      "plain_language_explanation": "Alpha-arbutin is the name SCCS uses for 4-hydroxyphenyl alpha-D-glucopyranoside. The stored catalogue name is Alpha Arbutin. The 2023 opinion discusses face creams and body lotions. It does not measure alpha-arbutin in the underarm products in this catalogue, and it does not say those products are face creams or body lotions.",
+      "safety_information": "The SCCS opinion adopted on 31 January 2023 says alpha-arbutin used in face creams up to 2% and in body lotions up to 0.5% is safe, including when those two uses are considered together. It says hydroquinone in formulations containing alpha-arbutin or beta-arbutin should remain as low as possible and should not be higher than the unavoidable traces in the arbutins. In the new studies described in the opinion, the limit of quantification for hydroquinone was 3 ppm and the limit of detection was 1 ppm. The 2015 opinion, SCCS/1552/15, reached the same face-cream and body-lotion concentrations and said combined use with other hydroquinone-releasing substances had not been evaluated in that opinion. Neither opinion gives the alpha-arbutin concentration in a product stored here, and neither assesses an underarm roll-on.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on alpha-arbutin and beta-arbutin, SCCS/1642/22",
+          "source_url": "https://health.ec.europa.eu/system/files/2023-02/sccs_o_264.pdf",
+          "source_type": "scientific_committee_opinion",
+          "notes": "Final SCCS opinion accessed 2026-12-05. Supports the reported functions, the 2% face-cream and 0.5% body-lotion statement, and the hydroquinone-trace qualification. It does not assess the underarm products stored here."
+        },
+        {
+          "source_title": "SCCS opinion on alpha-arbutin, SCCS/1552/15",
+          "source_url": "https://health.ec.europa.eu/publications/arbutin_en",
+          "source_type": "scientific_committee_opinion",
+          "notes": "SCCS conclusion page accessed 2026-12-05. Supports the 2015 face-cream and body-lotion concentrations and the statement that combined use with other hydroquinone-releasing substances was not evaluated in that opinion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Mandelic Acid",
+      "common_name": "mandelic acid",
+      "function": "Commission Decision 2006/257/EC lists mandelic acid, CAS 90-64-2, EC 202-007-6, chemical name benzeneacetic acid, alpha-hydroxy, with the function antimicrobial. That inventory was later replaced for labelling by a glossary that does not state functions. The antimicrobial function is the 2006 inventory text, not a test of a product stored here.",
+      "plain_language_explanation": "Mandelic acid is an alpha-hydroxy acid, but the FDA alpha hydroxy acid guidance read for this batch names glycolic acid, lactic acid, citric acid, alpha-hydroxyoctanoic acid, and alpha-hydroxydecanoic acid. It does not name mandelic acid. The concentration and pH conditions quoted for glycolic and lactic acid were therefore not copied onto this row. No CIR or SCCS opinion specific to mandelic acid was retrieved.",
+      "safety_information": "No ingredient safety assessment for mandelic acid was retrieved from CIR, SCCS, or the FDA alpha hydroxy acid guidance. The 2006 inventory identifies the substance and lists a function. It does not assess irritation, sun sensitivity, concentration, or pH, and it does not assess either underarm product stored here. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for mandelic acid",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the chemical name benzeneacetic acid, alpha-hydroxy, CAS 90-64-2, EC 202-007-6, and the listed function antimicrobial. It is not a safety assessment. The later glossary does not carry this function text."
+        },
+        {
+          "source_title": "FDA guidance: labeling for cosmetics containing alpha hydroxy acids",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-labeling-cosmetics-containing-alpha-hydroxy-acids",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA guidance accessed 2026-12-05. It names other alpha hydroxy acids and does not name mandelic acid. It is recorded to show that the glycolic and lactic acid conclusion was not applied to this row."
+        }
+      ]
+    },
+    {
+      "inci_name": "Cocamidopropyl Betaine",
+      "common_name": "cocamidopropyl betaine",
+      "function": "The 2012 CIR report defines cocamidopropyl betaine as a zwitterion whose fatty acids are derived from coconut oil. It reports the functions antistatic agent, hair-conditioning agent, miscellaneous skin-conditioning agent, cleansing surfactant, foam booster, and aqueous viscosity-increasing agent. Those are reported functions, not a test of a body wash stored here.",
+      "plain_language_explanation": "Cocamidopropyl betaine is a surfactant used in rinse-off cosmetics. The CIR report says the main sensitization concern comes from impurities, especially DMAPA and amidoamine, rather than from another toxicity finding. The report does not show the impurity level or concentration in either body wash stored here. The coconut-oil definition was not used to set animal-derived status, because the material in those products was not identified.",
+      "safety_information": "The CIR Expert Panel concluded that cocamidopropyl betaine and the related amidopropyl betaines are safe in the practices of use and concentration in that assessment when formulated to be nonsensitizing, which may be based on a quantitative risk assessment. The panel said these ingredients present no other significant toxicity in the data it reviewed, and it identified DMAPA and amidoamine impurities as known sensitizers. Whether either stored body wash is formulated to be nonsensitizing was not assessed. A 1991 CIR conclusion had included a 3% leave-on limit. The 2012 conclusion is the one stored here, and that older limit was not copied forward as a current condition.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Safety Assessment of Cocamidopropyl Betaine, 2012",
+          "source_url": "https://journals.sagepub.com/doi/full/10.1177/1091581812447202",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal article accessed 2026-12-05. Supports the coconut-oil fatty-acid definition, the reported functions, the nonsensitizing condition, and the impurity warning. It does not assess a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Coco-Glucoside",
+      "common_name": "coco-glucoside",
+      "function": "The 2011 CIR report defines coco-glucoside as the product obtained by condensation of coconut alcohol with glucose. Its reported function in that report is cleansing surfactant. That is a reported function, not a measurement of a body wash stored here.",
+      "plain_language_explanation": "Coco-glucoside is one of 19 alkyl glucosides in the CIR report. The panel said skin enzymes may break these ingredients down toward glucose and fatty alcohols. The coconut-alcohol definition does not identify the material in the stored products, so animal-derived status remains unknown.",
+      "safety_information": "The CIR Expert Panel concluded that coco-glucoside and the other listed alkyl glucosides are safe in the present practices of use and concentration when formulated to be non-irritating. The panel also said alkyl glucosides can enhance penetration of other ingredients, and that formulators should take care when safety of another ingredient depended on limited absorption. A human repeated-insult patch test of 1% active aqueous coco-glucoside was reported as not irritating or sensitizing. That test is not the concentration in either stored product, and whether those products are non-irritating was not assessed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Decyl Glucoside and Other Alkyl Glucosides, 19 December 2011",
+          "source_url": "https://www.cir-safety.org/sites/default/files/decylg122011FRx.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the coconut-alcohol definition, the cleansing-surfactant function, the non-irritating condition, and the penetration caution. It does not give the concentration in a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Butylene Glycol",
+      "common_name": "butylene glycol",
+      "function": "The 1985 CIR abstract says butylene glycol, hexylene glycol, ethoxydiglycol, and dipropylene glycol are viscous liquids used in cosmetics as humectants, emulsifiers, plasticizers, and solvents. Those are reported uses for the group. They were not measured in a hair product stored here. This row was not merged with the longer butylene glycol blend.",
+      "plain_language_explanation": "Butylene glycol is one of four glycols in the 1985 CIR report. The text stored here comes from the published abstract. The full paper was not read. The abstract does not say whether the butylene glycol in a stored product is the 1,3 form or another isomer, and it does not give a concentration.",
+      "safety_information": "The abstract concludes that butylene glycol, hexylene glycol, ethoxydiglycol, and dipropylene glycol are safe as presently used in cosmetics. That wording is tied to the uses reviewed in 1985. The same abstract says undiluted butylene glycol was not an eye irritant in rabbits but was an eye irritant in humans, and that a repeated-insult patch test produced no evidence of skin sensitization. Those findings were not applied to a finished product stored here. A later CIR reaffirmation was not read for this batch.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: Butylene Glycol, Hexylene Glycol, Ethoxydiglycol, and Dipropylene Glycol, 1985",
+          "source_url": "https://journals.sagepub.com/doi/10.3109/10915818509078692",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05. Supports the reported humectant, emulsifier, plasticizer, and solvent uses, the safe-as-presently-used conclusion, and the human eye-irritation finding for undiluted butylene glycol. The full article was not read."
+        }
+      ]
+    },
+    {
+      "inci_name": "Propanediol",
+      "common_name": "1,3-propanediol",
+      "function": "The 2018 CIR final report defines propanediol, CAS 504-63-2, as 1,3-propanediol and reports the functions solvent and viscosity-decreasing agent. Those functions were not measured in a hair product stored here. This row is not propylene glycol, which the same report identifies as 1,2-propanediol, and it was not merged with the separate stored name 1,2- Propandiol.",
+      "plain_language_explanation": "Propanediol in this CIR report is the three-carbon diol with hydroxyl groups on the first and third carbons. Propylene glycol is a different isomer. The catalogue keeps those names on different rows. The report does not give the propanediol concentration in either hair product stored here.",
+      "safety_information": "The CIR Expert Panel concluded that propanediol and six other named alkane diols are safe in cosmetics in the present practices of use and concentration described in that assessment. The same conclusion says the available data are insufficient to determine that 1,4-butanediol, 2,3-butanediol, and octanediol are safe. That insufficient-data statement does not apply to propanediol. The conclusion was not checked against a finished product stored here, and the origin of the propanediol in those products is unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Safety Assessment of Alkane Diols as Used in Cosmetics, 13 June 2018",
+          "source_url": "https://www.cir-safety.org/sites/default/files/aldiol032018FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the 1,3-propanediol identity, the solvent and viscosity-decreasing functions, and the conclusion limited to the practices of use and concentration in the assessment. It distinguishes propanediol from propylene glycol."
+        }
+      ]
+    },
+    {
+      "inci_name": "Triethanolamine",
+      "common_name": "triethanolamine",
+      "function": "The 2013 CIR report says triethanolamine is reported to function as a surfactant or pH adjuster. A reported function is not a measurement of either body wash stored here.",
+      "plain_language_explanation": "Triethanolamine is a tertiary amine used to adjust pH or act as a surfactant. The CIR report explains that it does not directly form a nitrosamine as readily as a secondary amine, but that it can break down toward diethanolamine, which can then form N-nitrosodiethanolamine. The report does not give the concentration in a stored product.",
+      "safety_information": "The CIR Expert Panel concluded that triethanolamine and the related ingredients named in that report are safe in the present practices of use and concentration described in the assessment when formulated to be nonirritating and when the levels of free diethanolamine do not exceed the practices of use and concentration of diethanolamine itself. The ingredients should not be used in cosmetic products in which N-nitroso compounds can be formed. Whether either stored body wash meets those conditions was not assessed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR report: Triethanolamine and triethanolamine-containing ingredients, 2013",
+          "source_url": "https://journals.sagepub.com/doi/full/10.1177/1091581813488804",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal article accessed 2026-12-05. Supports the surfactant and pH-adjuster functions, the nonirritating condition, the free-diethanolamine condition, and the N-nitroso restriction. It does not assess a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Ethylenediaminetetraacetic Acid",
+      "common_name": "EDTA",
+      "function": "The 2002 CIR abstract says EDTA and its salts function as chelating agents in cosmetic formulations. This row is the acid named in that report. It was not merged with Disodium EDTA or Sodium EDTA.",
+      "plain_language_explanation": "EDTA is ethylenediaminetetraacetic acid. The stored text comes from the published abstract of the CIR report that also covers several EDTA salts. The full paper was not read. A 2023 re-review was not retrieved. The amount of EDTA in either hair product stored here is unknown.",
+      "safety_information": "The CIR panel found that the named ingredients, including EDTA, are safe as used in cosmetic formulations. The abstract also says these chelating agents are cytotoxic and weakly genotoxic, but not carcinogenic; that oral exposures to EDTA produced adverse reproductive and developmental effects in animals; and that clinical tests reported no absorption of an EDTA salt through the skin. It says the ingredients are likely to change the passage of other chemicals into the skin because they chelate calcium. An inhalation estimate using conservative assumptions was below the dose shown to produce those reproductive or developmental effects. Those qualifications were not checked for a product stored here. The separate Disodium EDTA row already uses this abstract and was not changed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: Safety Assessment of EDTA and salts, 2002",
+          "source_url": "https://journals.sagepub.com/doi/10.1080/10915810290096522",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05 for the EDTA acid row. Supports the chelating function and the qualified safe-as-used conclusion for EDTA and the named salts. The full article was not read. This source was already stored on the separate Disodium EDTA row."
+        }
+      ]
+    },
+    {
+      "inci_name": "Butyrospermum Parkii (Shea) Butter",
+      "common_name": "shea butter",
+      "function": "The 2017 CIR report defines Butyrospermum Parkii (Shea) Butter as a fat obtained from the fruit of Butyrospermum parkii, and says the accepted scientific name for that plant is Vitellaria paradoxa. It reports the functions miscellaneous skin-conditioning agent, occlusive skin-conditioning agent, and nonaqueous viscosity-increasing agent. Those functions were not measured in a roll-on stored here.",
+      "plain_language_explanation": "Shea butter in this report is a plant fat from the shea fruit. The report treats shea-derived ingredients as complex botanical mixtures, not as single pure chemicals. The plant definition was not used to mark this row as not animal-derived, because the material in the stored products was not identified.",
+      "safety_information": "The CIR Expert Panel concluded that Butyrospermum Parkii (Shea) Butter and the other named shea-derived ingredients are safe in the present practices of use and concentration described in that assessment when formulated to be non-sensitizing. The panel also said botanical ingredients can each add to the same constituent in a finished formula, and that manufacturers should avoid reaching levels of known botanical constituents that may cause sensitization or other adverse effects. The report says there were no irritation or sensitization data for shea butter at its maximum reported leave-on use of 100%, while a human repeated patch test was negative at a lower concentration. Those conditions were not checked for either roll-on stored here.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Butyrospermum parkii (shea)-derived ingredients, 5 October 2017",
+          "source_url": "https://www.cir-safety.org/sites/default/files/shea092017final.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the plant-fat definition, the reported conditioning and viscosity functions, the non-sensitizing condition, and the botanical-mixture caution. It does not identify the material in a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "CI 19140",
+      "common_name": "colour index 19140",
+      "function": "Annex IV of Regulation (EC) No 1223/2009 lists colour index number 19140 as a yellow colorant. Colouring a cosmetic is the role of a listed colorant. That listing was not checked against the amount or purity of CI 19140 in either hair product stored here.",
+      "plain_language_explanation": "CI 19140 is the colour-index number in Annex IV, entry 44. The UK publication of that annex gives the chemical name as trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate and its insoluble barium, strontium, and zirconium lakes, salts, and pigments, with EC number 217-699-5 and colour yellow. FDA's cosmetics color table lists FD&C Yellow No. 5, which is this colour family, and points to 21 CFR 74.2705. The regulation text itself did not load.",
+      "safety_information": "Annex IV, entry 44, allows this colorant when the purity criteria are those set out in Commission Directive 95/45/EC for E 102. The entry read on 2026-12-05 does not state a maximum concentration. FDA's cosmetics color table places FD&C Yellow No. 5 among color additives subject to certification and marks eye-area use, general use including lipsticks, and external use as permitted, subject to the listing regulation. The eCFR page for 21 CFR 74.2705 did not load, so the certification and identity wording in that section was not read. Neither source shows that the colour in a stored product meets the purity criteria or is a certified batch.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex IV, entry 44, colour index 19140",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/IV",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex IV accessed 2026-12-05. Supports entry 44: colour index 19140, yellow, EC number 217-699-5, and the E 102 purity condition. It does not show the purity or concentration in a stored product."
+        },
+        {
+          "source_title": "FDA: Color Additives Permitted for Use in Cosmetics",
+          "source_url": "https://www.fda.gov/cosmetics/cosmetic-ingredient-names/color-additives-permitted-use-cosmetics",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA table accessed 2026-12-05. Supports the listing of FD&C Yellow No. 5 as a certified color additive permitted for eye-area, general, and external cosmetic use, with a pointer to 21 CFR 74.2705. The regulation text was not retrieved."
+        }
+      ]
+    }
+  ]
+}
