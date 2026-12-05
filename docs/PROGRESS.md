@@ -8,7 +8,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 - Frontend: React with Vite
 - Routing and icons: React Router, Lucide React
-- Backend: Node.js with Express
+- Backend: Node.js with Express, ES modules
 - Database (planned): PostgreSQL via Supabase
 - Version control: Git and GitHub
 - AI integration: planned for a later phase
@@ -20,14 +20,16 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - React + Vite frontend scaffolded.
 - React Router and Lucide dependencies installed.
 - Express backend dependencies installed.
+- Backend API foundation: Express app, CORS for `http://localhost:5173`, JSON parsing, `GET /api/health`, environment placeholders, and `start` / `dev` scripts.
+- Server converted to ES modules (`"type": "module"`, `import` / `export`, dotenv via `dotenv/config`).
+- Backend health endpoint verified locally. `GET /api/health` returned success on port 5000.
 
 ## In progress
 
-- Backend API foundation.
+- None. The backend foundation is in place and the next milestone has not started.
 
 ## Pending milestones
 
-- Backend health endpoint verification.
 - Tailwind setup and frontend design.
 - Supabase database setup.
 - Product catalogue.
@@ -43,7 +45,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-Backend foundation. The Express application, CORS for the Vite dev server, JSON parsing, the health route, environment placeholders, and npm scripts are being put in place. Frontend screens, database schema, catalogue data, and AI features are not part of this phase.
+Backend foundation is complete. The API serves a health check only. Frontend screens, database schema, catalogue data, and AI features have not started.
 
 ## Known limitations and risks
 
@@ -56,4 +58,4 @@ Backend foundation. The Express application, CORS for the Vite dev server, JSON 
 
 ## Next immediate task
 
-Start the API and verify `GET /api/health` returns success before any frontend or database work.
+Set up Tailwind and the frontend design. Leave the verified health API as-is until a screen needs to call it.
