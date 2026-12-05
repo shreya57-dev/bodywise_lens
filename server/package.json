@@ -10,6 +10,7 @@
     "db:setup": "node src/scripts/setupSchema.js",
     "db:seed:products": "node src/scripts/seedProducts.js",
     "db:seed:ingredients": "node src/scripts/seedIngredients.js",
+    "db:research:ingredients-1": "node src/scripts/researchIngredientsBatch1.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

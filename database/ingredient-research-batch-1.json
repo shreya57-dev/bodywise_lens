@@ -1,0 +1,109 @@
+{
+  "accessed_at": "2026-12-05",
+  "ingredients": [
+    {
+      "inci_name": "Salicylic Acid",
+      "common_name": "2-hydroxybenzoic acid",
+      "function": "A 2018 CIR draft review reports cosmetic functions for salicylic acid that include hair and skin conditioning, and less often use as a preservative or fragrance ingredient. A reported function is not a safety conclusion and was not measured in any product in this catalogue.",
+      "plain_language_explanation": "Salicylic acid is the ingredient the CIR draft identifies as 2-hydroxybenzoic acid. The EU Scientific Committee on Consumer Safety published an opinion on salicylic acid as a cosmetic ingredient on 6–7 June 2023. Neither source reports the concentration or pH of salicylic acid in the products stored here.",
+      "safety_information": "The 2023 SCCS opinion (SCCS/1646/22) says salicylic acid is safe as a preservative at 0.5% under the restrictions then in place, and safe for stated non-preservative uses up to 3.0% in rinse-off hair products, 2.0% in other products except the categories it lists, and 0.5% in body lotion, eye shadow, mascara, eyeliner, lipstick, oral products, and non-spray deodorant. It says salicylic acid is an eye irritant that can cause serious eye damage. The opinion does not apply to sprayable products that may expose the lungs, notes a concern for children aged 3–10 years because exposure data were missing, and does not assess children under 3 or other salicylates and salicylic acid salts. The 2018 CIR document is a tentative draft, not a final report. Its draft conclusion says salicylic acid and 18 salicylates are safe in the practices of use and concentration described when formulated to be non-irritating and non-sensitizing, which may be based on a quantitative risk assessment. These conditions were not checked for the finished products in this catalogue.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on salicylic acid (CAS No. 69-72-7), SCCS/1646/22",
+          "source_url": "https://health.ec.europa.eu/publications/salicylic-acid-cas-no-69-72-7-ec-no-200-712-3_en",
+          "source_type": "scientific_committee_opinion",
+          "notes": "Independent scientific opinion accessed 2026-12-05. Supports the stated preservative and non-preservative concentration limits, eye-irritant warning, inhalation exclusion, and age limits. It does not report the concentration in any Bodywise Lens product."
+        },
+        {
+          "source_title": "CIR tentative safety assessment of salicylic acid and salicylates, December 2018",
+          "source_url": "https://www.cir-safety.org/sites/default/files/salicy122018tent.pdf",
+          "source_type": "draft_safety_assessment",
+          "notes": "Draft CIR assessment accessed 2026-12-05. Supports the reported cosmetic functions and the tentative conclusion that use is conditional on non-irritating and non-sensitizing formulation. It was open for comment and is not a final CIR conclusion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Lactic Acid",
+      "common_name": "lactic acid",
+      "function": "FDA identifies lactic acid as an alpha hydroxy acid used in cosmetic products. That identifies an ingredient class. It is not a finding about what a finished product will do.",
+      "plain_language_explanation": "Lactic acid is one of the alpha hydroxy acids named in FDA's 2005 labeling guidance. The CIR panel page was opened on 2026-12-05, but it returned only the assessment title and a download prompt, not the report text. The CIR conclusion stored here is the 1998 conclusion quoted by FDA, not text read from the CIR page. The quoted conditions on concentration and pH were not checked against the products in this catalogue.",
+      "safety_information": "FDA says evidence suggests that topically applied cosmetics containing alpha hydroxy acids may increase skin sensitivity to the sun during use and for up to a week after use stops, which may increase the chance of sunburn. FDA recommends a sunburn-alert statement for cosmetics that contain an alpha hydroxy acid and are applied to skin or mucous membrane. The guidance says this is a recommendation, not a legally enforceable requirement. FDA says much of the reviewed clinical evidence used glycolic acid, and that it believes other alpha hydroxy acids used in cosmetics may have the same effect. FDA quotes a 1998 CIR conclusion that glycolic and lactic acid, their common salts, and their simple esters are safe at up to 10% and a final formulation pH of at least 3.5 when formulated to avoid increasing sun sensitivity or when directions include daily sun protection, and safe in salon products at up to 30% and pH of at least 3.0 for brief rinsing use by trained professionals with daily sun protection. This catalogue does not know the lactic acid concentration or pH in any stored product.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "FDA guidance: labeling for cosmetics containing alpha hydroxy acids",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-labeling-cosmetics-containing-alpha-hydroxy-acids",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA guidance accessed 2026-12-05. Supports the alpha hydroxy acid classification, the sun-sensitivity labeling recommendation, and the quotation of the 1998 CIR conclusion. It does not measure lactic acid in any product stored here."
+        },
+        {
+          "source_title": "CIR panel page: Safety Assessment of Alpha Hydroxy Acids as Used in Cosmetics",
+          "source_url": "https://www.cir-safety.org/panelbook/safety-assessment-alpha-hydroxy-acids-used-cosmetics",
+          "source_type": "assessment_index",
+          "notes": "Page accessed 2026-12-05. It confirmed the assessment title but did not return the report text. It is not the source of the quoted safety conclusion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Glycerin",
+      "common_name": "glycerin",
+      "function": "The CIR assessment reports these cosmetic functions for glycerin: denaturant, fragrance ingredient, hair conditioning agent, humectant, oral care agent, oral health-care drug, skin protectant, skin-conditioning humectant, and viscosity-decreasing agent. A reported function is not the tested role of glycerin in a product stored here.",
+      "plain_language_explanation": "The PubMed record and the journal page are the same 2019 CIR safety assessment of glycerin as used in cosmetics. The panel reviewed animal and human data. Its conclusion is limited to the practices of use and concentration described in that assessment.",
+      "safety_information": "The CIR panel concluded that glycerin is safe as a cosmetic ingredient in the practices of use and concentration described in that safety assessment. That is not a statement that every product containing glycerin is safe, and the assessment does not give the glycerin concentration in the products stored here. It also does not show whether that glycerin comes from a plant, animal, or synthetic source.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "PubMed: Safety Assessment of Glycerin as Used in Cosmetics",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/31840548/",
+          "source_type": "published_safety_assessment",
+          "notes": "PubMed record accessed 2026-12-05. Supports the reported functions and the CIR conclusion limited to the practices of use and concentration in the assessment."
+        },
+        {
+          "source_title": "International Journal of Toxicology: Safety Assessment of Glycerin as Used in Cosmetics",
+          "source_url": "https://journals.sagepub.com/doi/10.1177/1091581819883820",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal page accessed 2026-12-05. This is the same CIR assessment as the PubMed record. It supports the same function list and the same qualified safety conclusion."
+        }
+      ]
+    },
+    {
+      "inci_name": "Propylene Glycol",
+      "common_name": "propylene glycol",
+      "function": "The CIR abstract reports that propylene glycol functions as a skin-conditioning agent, viscosity-decreasing agent, solvent, and fragrance ingredient. Those are reported functions, not a test of the products in this catalogue.",
+      "plain_language_explanation": "The PubMed record summarizes the CIR safety assessment of propylene glycol, tripropylene glycol, and polypropylene glycols. The journal page for the same article did not load on 2026-12-05, so the stored text uses the PubMed abstract only.",
+      "safety_information": "The abstract says propylene glycol is generally nontoxic and noncarcinogenic, that clinical studies showed no dermal sensitization at use concentrations, and that concerns about irritation remained. The panel concluded that propylene glycol, tripropylene glycol, and polypropylene glycols of three or more units are safe as used in cosmetic formulations when formulated to be non-irritating. Whether any product stored here is formulated to be non-irritating was not assessed. The source of the propylene glycol in those products is unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "PubMed: Safety assessment of propylene glycol, tripropylene glycol, and PPGs as used in cosmetics",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/23064775/",
+          "source_type": "published_safety_assessment",
+          "notes": "PubMed abstract accessed 2026-12-05. Supports the reported functions and the conclusion that use is conditional on non-irritating formulation. The full paper was not available from this record."
+        }
+      ]
+    },
+    {
+      "inci_name": "Perfume",
+      "common_name": "fragrance mixture",
+      "function": "The stored ingredient name is Perfume. IFRA describes fragrances as mixtures of fragrance materials used in consumer products. The name does not identify those materials and does not show that a product is fragrance-free.",
+      "plain_language_explanation": "IFRA Standards are rules for particular fragrance materials. They can limit, restrict, or ban a material when a safety assessment raises a concern. They are aimed at fragrance companies. They do not publish the formula behind a product ingredient listed as Perfume.",
+      "safety_information": "IFRA says companies remain responsible for placing safe products on the market. An IFRA Standards Conformity Certificate applies to a fragrance mixture and does not replace a safety assessment. IFRA says the standards are voluntary and do not remove duties under national or local law. These pages do not identify the materials in the Perfume entries in this catalogue and do not show that those entries meet an IFRA Standard.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "IFRA Standards",
+          "source_url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the description of the Standards as limits, restrictions, or bans for certain fragrance materials, and the statement that companies remain responsible for product safety. It does not disclose the composition of Perfume in this catalogue."
+        },
+        {
+          "source_title": "Understanding the IFRA Standards",
+          "source_url": "https://ifrafragrance.org/understanding-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the statement that a conformity certificate does not replace a safety assessment and that the standards are voluntary. It does not prove that a product listing Perfume is fragrance-free or compliant."
+        }
+      ]
+    }
+  ]
+}
