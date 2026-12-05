@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { ApiError, apiGet } from '../api/catalogue.js'
+import ExpectationChecker from '../components/ExpectationChecker.jsx'
 import IngredientItem from '../components/IngredientItem.jsx'
 import ProductImage from '../components/ProductImage.jsx'
 
@@ -111,24 +112,7 @@ export default function ProductPage() {
             </div>
           </article>
 
-          <section className="detail-section">
-            <h2>Brand-stated positioning</h2>
-            <p className="section-note">
-              This is how the product page describes the product. Bodywise Lens has not
-              independently verified these outcomes.
-            </p>
-            <p>{product.intended_benefits || 'No brand-stated positioning has been recorded.'}</p>
-          </section>
-
-          <section className="detail-section">
-            <h2>Usage</h2>
-            <p>{product.usage_instructions || 'No usage instructions have been recorded.'}</p>
-          </section>
-
-          <section className="detail-section">
-            <h2>Precautions</h2>
-            <p>{product.precautions || 'No precautions have been recorded.'}</p>
-          </section>
+          <ExpectationChecker product={product} />
 
           <section className="detail-section">
             <h2>Published ingredient list</h2>
