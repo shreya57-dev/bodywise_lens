@@ -24,16 +24,17 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Server converted to ES modules (`"type": "module"`, `import` / `export`, dotenv via `dotenv/config`).
 - Backend health endpoint verified locally. `GET /api/health` returned success on port 5000.
 - Neon connection verified. `GET /api/health/db` is in place, and the schema setup connected to Neon.
-- Database schema created and applied on Neon. Tables: `products`, `ingredients`, `product_ingredients`, `ingredient_sources`. All four are empty.
+- Database schema created and applied on Neon. Tables: `products`, `ingredients`, `product_ingredients`, `ingredient_sources`.
+- Initial six-product catalogue seeded into `products` from the official Be Bodywise pages accessed on 2026-12-05. A second seed run left the row count at 6, with 6 unique slugs, official URLs on every row, and no rows in the ingredient tables.
 
 ## In progress
 
-- None. The schema is applied and the next milestone has not started.
+- None. Ingredient normalisation has not started.
 
 ## Pending milestones
 
 - Tailwind setup and frontend design.
-- Product catalogue.
+- Ingredient normalisation and evidence for the six products.
 - Product intelligence.
 - Ingredient intelligence.
 - Expectation checker.
@@ -46,12 +47,13 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-The Neon schema is applied and empty. Frontend screens, catalogue data, and AI features have not started.
+Six official products are in Neon. Ingredient tables are still empty. Frontend screens and AI features have not started.
 
 ## Known limitations and risks
 
-- The API exposes `GET /api/health` and `GET /api/health/db`. There is no catalogue data yet.
-- The four schema tables exist on Neon and contain no rows. `updated_at` is set on insert and is not refreshed automatically on later updates.
+- The API exposes `GET /api/health` and `GET /api/health/db`. It does not yet serve the catalogue.
+- `products` has the six seeded rows. `ingredients`, `product_ingredients`, and `ingredient_sources` have zero rows. Published ingredient lists are stored only in `database/seed-products.json` for the next batch.
+- Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null. `updated_at` is refreshed when a seeded slug is updated.
 - CORS allows `http://localhost:5173` only. A deployed frontend origin is not configured yet.
 - The frontend is still the Vite starter. It does not call the API.
 - AI behaviour, catalogue accuracy, and suitability guidance are undefined. Those features must not present unverified product claims or medical advice.
@@ -59,4 +61,4 @@ The Neon schema is applied and empty. Frontend screens, catalogue data, and AI f
 
 ## Next immediate task
 
-Load a verified product catalogue into the empty `products` table. Keep ingredient safety fields empty until each claim has a source.
+Normalise the published ingredient lists into `ingredients`, `product_ingredients`, and `ingredient_sources`, with sources for every safety statement. Do not infer safety, vegan status, or animal origin.

@@ -1,0 +1,127 @@
+{
+  "accessed_at": "2026-12-05",
+  "notes": "Product rows only. published_ingredient_list and research_notes stay in this file for Batch 4B. They are not inserted into ingredients, product_ingredients, or ingredient_sources. Benefit text records what the official page states. It is not an independent clinical finding.",
+  "products": [
+    {
+      "name": "4% AHA BHA Underarm Roll On - 50 mL - No Fragrance",
+      "slug": "4-aha-bha-underarm-roll-on-no-fragrance",
+      "category": "Underarm care",
+      "description": "Underarm roll-on listed by Be Bodywise in a 50 mL size. The page positions it for odour control and underarm pigmentation. The page states 1% salicylic acid, 1% mandelic acid, and 2% lactic acid. The page title says no fragrance, but the published ingredient list includes Perfume, so that title is not stored as a verified formulation fact.",
+      "intended_benefits": "The product page states that the roll-on is meant to control body odour, keep underarms feeling fresh through the day, and reduce underarm pigmentation over time. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: apply directly on the underarm skin, roll evenly, and allow the product to dry completely. It says to use daily for best results, and to let the product absorb before wearing clothes. It suggests waiting 6-12 hours after waxing.",
+      "precautions": "The page recommends a patch test before use: apply to a small area on the arm or inner elbow, keep the area dry, leave it for 12-24 hours, and do not use the product if redness, itching, or irritation appears. The page says it is suitable for women above 18 years of age.",
+      "product_url": "https://bebodywise.com/product/4-aha-bha-underarm-roll-on-no-fragrance",
+      "image_url": "https://i.mscwlns.co/media/misc/pdp_rcl/4-aha-bha-underarm-roll-on-no-fragrance/UARO%20No%20fragrance%20Thumbnail_1bxlkx.jpg?tr=w-600",
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Aqua, Propylene Glycol, Butyrospermum Parkii (Shea) Butter, Lactic Acid, Sodium Lactate, Glycerin, Lysolecithin (and) Sclerotium Gum (and) Xanthan Gum (and) Pullulan, Mandelic Acid, Salicylic Acid, Aqua (and) Sodium Benzoate (and) Potassium Sorbate, Polysorbate 20, Alpha Arbutin, Tocopheryl Acetate, Silica, Perfume.",
+      "research_notes": [
+        "Official page title says No Fragrance, and one FAQ answer says the roll-on is free from fragrances. The published ingredient list on the same page ends with Perfume. Fragrance-free is not recorded as a verified formulation fact.",
+        "The page also states 0% alcohol, 0% aluminium, and that the product is 100% safe. Those are brand statements. They are not stored as verified safety findings.",
+        "A FAQ answer mentions aloe vera. Aloe vera does not appear in the published ingredient list on the page accessed on 2026-12-05.",
+        "The page publishes a 113-woman consumer study and bacteria-reduction figures. Those figures are advertisements on the page, not evidence added by this catalogue.",
+        "Customer reviews on the page were not copied into the database."
+      ]
+    },
+    {
+      "name": "6% AHA BHA Underarm Roll On - 50 ml - Fragrance free",
+      "slug": "6-aha-bha-underarm-roll-on-frag-free",
+      "category": "Underarm care",
+      "description": "Underarm roll-on listed by Be Bodywise in a 50 ml size. The page positions it for odour control and underarm pigmentation. The page states a 6% AHA BHA formula and names 4% lactic acid, alpha arbutin, mulberry extract, and 1% salicylic acid among the highlighted actives. The page title says fragrance free, but the published ingredient list includes Perfume, so that title is not stored as a verified formulation fact.",
+      "intended_benefits": "The product page states that the roll-on is meant to exfoliate, reduce underarm pigmentation, and control odour. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: apply directly on the underarm skin, roll evenly, and allow the product to dry completely. It says to use daily for best results. A FAQ answer says it can be used twice a day on clean skin. It suggests waiting 6-12 hours after waxing and letting the product absorb before wearing clothes.",
+      "precautions": "The page says not to apply it on broken or irritated skin. It recommends a patch test: apply to a small area on the arm or inner elbow, keep the area dry, leave it for 12-24 hours, and do not use the product if redness, itching, or irritation appears.",
+      "product_url": "https://bebodywise.com/product/6-aha-bha-underarm-roll-on-frag-free",
+      "image_url": "https://i.mscwlns.co/media/misc/pdp_rcl/6-aha-bha-underarm-roll-on-frag-free/AppThumbnail_6UARO_FF%20%282%29_cfpvfx.png?tr=w-600",
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Aqua, Lactic Acid , Propylene Glycol , Butyrospermum Parkii (Shea) Butter, Glycerin , Perfume, Aqua (and) Sodium Benzoate (and) Potassium Sorbate, Kojic Acid, Mandelic Acid, Salicylic Acid, Silica , Alpha Arbutin, Morus Alba (Mulberry) Extract, PEG-40 Hydrogenated Castor Oil, Tocopheryl Acetate, Acacia Senegal Gum (and) Xanthan Gum, Polysorbate 20, Xanthan Gum, Sodium lactate",
+      "research_notes": [
+        "The page title and a fragrance selector both say fragrance free. The published ingredient list includes Perfume. Fragrance-free is not recorded as a verified formulation fact.",
+        "The page names kojic acid, mandelic acid, salicylic acid, and alpha arbutin in the ingredient list. Highlighted percentages are only stated for lactic acid (4%) and salicylic acid (1%). Other concentrations were not published on the page accessed on 2026-12-05.",
+        "A review on the page mentions fragrance. Reviews were not copied into the database.",
+        "The page says the formula is alcohol-free and aluminium-free in a customer review, not in the ingredient list itself. That was not recorded as a verified formulation fact."
+      ]
+    },
+    {
+      "name": "Advanced Hair Growth Serum",
+      "slug": "advanced-hair-growth-serum",
+      "category": "Hair care",
+      "description": "Leave-on hair serum listed by Be Bodywise. The page positions it for hair thinning, hair fall, and hair growth. The page states highlighted actives of 3% Redensyl, 2% Aminexil, 2% Anagain, and 1% rosemary. It also lists dropper sizes of 30 ml and 50 ml and says those sizes use the same formula. This record does not treat the serum and the roll-on as one confirmed formula.",
+      "intended_benefits": "The product page states that the serum is meant to support hair growth, reduce hair fall, and increase hair volume. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: spray on the affected scalp area, then massage gently with the fingers so it is absorbed, and leave it on. It says to use it once every day and for at least 3 months. The page uses the word spray for this serum.",
+      "precautions": "The page says the product should be used for at least 3 months for lasting results, and that it is suitable for women ages 18 and above. No separate patch-test instruction was found on the page accessed on 2026-12-05.",
+      "product_url": "https://bebodywise.com/product/advanced-hair-growth-serum",
+      "image_url": null,
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Aqua, Propanediol, Butylene Glycol, Propylene Glycol, Glycerin (and) Aqua (and) Sodium Metabisulfite (and) Larix Europaea Wood Extract (and) Glycine (and) Zinc Chloride (and) Camellia Sinensis Leaf Extract (Redensyl), Trigonella Foenum-Graecum (Fenugreek) Seed Extract, Diaminopyrim-idine Oxide (Aminexil ), Pisum Sativum (Pea) Sprout Extract (and) Phenoxyethanol (and) Sodium Benzoate (and) Aqua (Anagain), Butylene Glycol (and) Aqua (and) PPG-26-Buteth-26 (and) PEG-40 Hydrogenated Castor Oil (and) Apigenin (and) Oleanolic Acid (and) Biotinoyl Tripeptide-1 (Procapil), Phenoxyethanol (and) Ethylhexylglycerin, Red Clover Extract, Rosmarinus Officinalis (Rosemary) Leaf Extract, D-Panthanol, Glycerin, Moringa Oleifera (Moringa) Leaf Extract, Ethylenediaminetetraacetic Acid, Propanediol (and) Aqua (and) Arginine (and) Lactic Acid (and) Glycine Soja (Soybean) Germ Extract (and) Triticum Vulgare (Wheat) Germ Extract (and) Scutellaria Baicalensis Root Extract (and) Sodium Benzoate (and) Gluconolactone (and) Calcium Gluconate (Baicapil), Serenoa Serrulata (Saw Palmetto) Fruit Extract, Fragrance, CI 19140, CI 42090.",
+      "research_notes": [
+        "The only image returned for this page on 2026-12-05 was the Be Bodywise logo, not a product photograph. image_url is null.",
+        "The page says No Side Effects. That is a brand statement and is not stored as a verified safety finding.",
+        "The published how-to-use line says spray, while the size selector offers a dropper. Both details are kept as published.",
+        "The page's ingredient paragraph is prefixed with Advanced Hair Growth Serum. The list above is the ingredient text after that label. Combined entries such as Redensyl, Anagain, Procapil, and Baicapil are kept as single published entries.",
+        "The page says the formula is free of animal-derived ingredients. That claim is not copied into ingredient safety fields in this batch.",
+        "Highlighted percentages on this page differ from percentages on the roll-on page. The two products are stored separately and are not treated as one confirmed formula.",
+        "Customer reviews on the page were not copied into the database."
+      ]
+    },
+    {
+      "name": "Advanced Hair Growth Roll On 50mL",
+      "slug": "hair-growth-serum-roll-on-50ml",
+      "category": "Hair care",
+      "description": "Hair product listed by Be Bodywise as a 50 mL roll-on. The page positions it for hair thinning and hair growth, with a roll-on applicator. The opening copy states 3% rosemary, 3% Redensyl, 2% Anagain, and 2% Aminexil. A later section on the same page states different levels, including 3% Redensyl, 3% Procapil, 2% Baicapil, 5% saw palmetto, 2% red clover, 3% fenugreek, and 3% moringa. This record keeps the roll-on separate from the serum and does not treat the two as one confirmed formula.",
+      "intended_benefits": "The product page states that the roll-on is meant to support hair growth, reduce hair thinning, and increase hair volume. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: apply the roll-on directly on the entire scalp for 2 minutes, massage so the serum is absorbed, and do this twice daily for 3 months. It says hair oil can be applied after 6 hours.",
+      "precautions": "The page says to use it for at least 3 months, and that it is suitable for women above 18 years of age. No separate patch-test instruction was found on the page accessed on 2026-12-05.",
+      "product_url": "https://bebodywise.com/product/hair-growth-serum-roll-on-50ml",
+      "image_url": "https://i.mscwlns.co/media/misc/pdp_rcl/hair-growth-serum-roll-on-50ml/thumbnailjpg_68mt2d.jpg?tr=w-600",
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Aqua, Propanediol, Butylene Glycol, Propylene Glycol, Glycerin (and) Aqua (and) Sodium Metabisulfite (and) Larix Europaea Wood Extract (and) Glycine (and) Zinc Chloride (and) Camellia Sinensis Leaf Extract (Redensyl), Trigonella Foenum-Graecum (Fenugreek) Seed Extract, Diaminopyrim-idine Oxide (Aminexil ), Pisum Sativum (Pea) Sprout Extract (and) Phenoxyethanol (and) Sodium Benzoate (and) Aqua (Anagain), Butylene Glycol (and) Aqua (and) PPG-26-Buteth-26 (and) PEG-40 Hydrogenated Castor Oil (and) Apigenin (and) Oleanolic Acid (and) Biotinoyl Tripeptide-1 (Procapil), Phenoxyethanol (and) Ethylhexylglycerin, Red Clover Extract, Rosmarinus Officinalis (Rosemary) Leaf Extract, D-Panthanol, Glycerin, Moringa Oleifera (Moringa) Leaf Extract, Ethylenediaminetetraacetic Acid, Propanediol (and) Aqua (and) Arginine (and) Lactic Acid (and) Glycine Soja (Soybean) Germ Extract (and) Triticum Vulgare (Wheat) Germ Extract (and) Scutellaria Baicalensis Root Extract (and) Sodium Benzoate (and) Gluconolactone (and) Calcium Gluconate (Baicapil), Serenoa Serrulata (Saw Palmetto) Fruit Extract, Fragrance, CI 19140, CI 42090.",
+      "research_notes": [
+        "The roll-on has its own product URL and format. It is not merged with Advanced Hair Growth Serum.",
+        "Highlighted active levels in the opening copy do not match the levels in the Important Information section on the same page. Neither set is stored as a verified concentration.",
+        "The published ingredient-name list on this page matches the serum page list as captured on 2026-12-05, including combined entries. Matching lists are not treated as proof that the formulas are identical.",
+        "The page says the formula is free of animal-derived ingredients. That claim is not copied into ingredient safety fields in this batch.",
+        "Customer stories and reviews on the page were not copied into the database."
+      ]
+    },
+    {
+      "name": "1% Salicylic Acid Body Wash - 100 mL",
+      "slug": "1-salicylic-acid-body-wash-100ml",
+      "category": "Body care",
+      "description": "Body wash listed by Be Bodywise in a 100 mL size. The page positions it for body acne, clogged pores, bumpy skin, and the appearance of strawberry skin. The page highlights 1% salicylic acid and chamomile extract.",
+      "intended_benefits": "The product page states that the wash is meant to exfoliate, unclog pores, help with body acne, and improve the appearance of strawberry skin over time. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: on wet skin, take some body wash in the palms or on a loofah, massage it into the skin in a gentle circular motion, then rinse. One section says to use it twice daily for 3 months. A FAQ answer says to use it once a day. Both frequencies are published on the same page.",
+      "precautions": "The page recommends a patch test: apply to a small area on the arm or inner elbow, keep the area dry, leave it for 12-24 hours, and do not use the product if redness, itching, or irritation appears. A FAQ answer says it is not recommended for very dry skin, and that people with sensitive skin should patch test first. A FAQ answer says this wash will not lighten skin.",
+      "product_url": "https://bebodywise.com/product/1-salicylic-acid-body-wash-100ml",
+      "image_url": "https://i.mscwlns.co/media/misc/pdp_rcl/1-salicylic-acid-body-wash-100ml/Product_Hero_luoezp.jpg?tr=w-600",
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Purified Water, Acrylate Copolymer, Sodium Lauroyl Sarcosinate, Coco-Glucoside, Cocamidopropyl Betaine, Triethanolamine, Salicylic Acid, Erythritol, Phenoxyethanol & Ethylhexylglycerin, IFRA Certified Fragrance, Saccharide Isomerate, Citric Acid, Chamomile Extract, Biodegradable Encapsulated Salicylic Acid Beads, Sodium Citrate, Sodium EDTA, Brilliant Blue FCF C.I. No. 42090",
+      "research_notes": [
+        "Usage frequency conflicts on the page: the introduction says twice daily for 3 months, and a FAQ answer says once a day.",
+        "A FAQ answer says the wash will not cause rash or irritation. That is a brand statement and is not stored as a verified safety finding. The patch-test instruction is stored instead.",
+        "The page also says the wash has antibacterial properties. That is a brand statement, not an independent finding.",
+        "A shorter ingredient line on the page names only 1% salicylic acid and chamomile extract. The full published list is stored separately for Batch 4B.",
+        "Customer reviews on the page were not copied into the database."
+      ]
+    },
+    {
+      "name": "5% AHA BHA Exfoliating Body Wash - 250 mL",
+      "slug": "5-aha-bha-bodywash",
+      "category": "Body care",
+      "description": "Exfoliating body wash listed by Be Bodywise in a 250 mL size. The page positions it for exfoliation, tanning, body acne, and rough texture. The page highlights lactic acid, glycolic acid, and salicylic acid. Marketing sections also name vitamin E and aloe.",
+      "intended_benefits": "The product page states that the wash is meant to reduce the look of tanning, dark patches, and rough texture, help with body acne and strawberry skin, and leave skin hydrated. These are brand statements from the page accessed on 2026-12-05, not independently verified clinical results.",
+      "usage_instructions": "The page says: apply a generous amount to the palms or a loofah, massage onto wet skin in a circular motion, rinse thoroughly, and use sun protection after exfoliating. A FAQ answer says people new to exfoliation should start with 2-3 uses a week and increase toward daily use. The page says the wash is for the body, not the face.",
+      "precautions": "The page says to use it regularly for 3-4 months to see a noticeable difference, and to patch test first: apply to a small area on the arm or inner elbow, keep the area dry, leave it for 12-24 hours, and stop if redness, itching, or irritation appears. It says AHAs and BHAs can make skin more sensitive to the sun and recommends a broad-spectrum sunscreen of SPF 30 or higher. It says not to use the wash on the face. It says to reduce or stop use if redness, dryness, or irritation appears.",
+      "product_url": "https://bebodywise.com/product/5-aha-bha-bodywash",
+      "image_url": "https://i.mscwlns.co/media/misc/pdp_rcl/5-aha-bha-bodywash/Artboard%203%20%281%29_78eybk.jpg?tr=w-600",
+      "source_accessed_at": "2026-12-05",
+      "published_ingredient_list": "Aqua, Coco-Glucoside, Cocamidopropyl Betaine, Triethanolamine, Lactic Acid , 1,2- Propandiol, Glycerin , Glycolic Acid, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Aloe Barbadensis (Aloevera) Leaf Extract, Perfume, Polysorbate 20, Salicylic Acid, Phenoxyethanol (and) Ethylhexylglycerin, Erythritol, Natural Perlite Beads, Encapsulated Blue Beads, Disodium EDTA, Tocopheryl Acetate, CI 42090.",
+      "research_notes": [
+        "The page line beginning Formulated Without includes the words Vegan and Cruelty Free in the same list as sulfate-free and paraben-free. That wording does not clearly establish a vegan or cruelty-free status, so neither is recorded as a verified fact.",
+        "A FAQ answer says the wash contains shea butter and oils. Shea butter does not appear in the published ingredient list on the page accessed on 2026-12-05.",
+        "The page title includes Clinically Tested. No study details were published in the captured page text, so clinical proof is not recorded.",
+        "Concentrations of lactic acid, glycolic acid, and salicylic acid inside the stated 5% AHA BHA total were not published as separate figures on the page accessed on 2026-12-05.",
+        "Customer reviews on the page were not copied into the database."
+      ]
+    }
+  ]
+}
