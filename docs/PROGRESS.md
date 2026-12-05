@@ -27,10 +27,11 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Database schema created and applied on Neon. Tables: `products`, `ingredients`, `product_ingredients`, `ingredient_sources`.
 - Initial six-product catalogue seeded into `products` from the official Be Bodywise pages accessed on 2026-12-05. A second seed run left the row count at 6, with 6 unique slugs and official URLs on every row.
 - Published ingredient lists imported. Neon has 61 ingredient rows, 113 product-ingredient links, and 113 source rows. A second import added no duplicates. Every ingredient is `unknown` / `unverified`, with safety and function fields left null.
+- Product catalogue REST API added and tested against Neon: `GET /api/products`, `GET /api/products/:slug`, `GET /api/products/:slug/ingredients`, and `GET /api/categories`. Existing health routes still returned success.
 
 ## In progress
 
-- None. Ingredient presence is imported. Safety and function research has not started.
+- None. The catalogue API is available. The frontend does not call it yet.
 
 ## Pending milestones
 
@@ -48,11 +49,12 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-Six products and their published ingredient lists are in Neon. Ingredient safety and function are still empty. Frontend screens and AI features have not started.
+The catalogue API can list products, categories, and published ingredients. The frontend does not call it yet. Ingredient safety and function fields are still null.
 
 ## Known limitations and risks
 
-- The API exposes `GET /api/health` and `GET /api/health/db`. It does not yet serve the catalogue.
+- The API exposes health checks and the catalogue routes. Catalogue responses return stored database values only. Null ingredient function, explanation, and safety fields stay null.
+- `GET /api/products?search=` matches both name and description, so a term such as `salicylic` can return more than the product whose name contains that word.
 - `products` has six rows. `ingredients` has 61 rows, `product_ingredients` has 113 rows, and `ingredient_sources` has 113 rows. Source notes record presence on a brand page only. They are not safety conclusions. Combined `(and)` entries were kept as published. `Sodium lactate` was stored once as the first published spelling, `Sodium Lactate`.
 - Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null.
 - CORS allows `http://localhost:5173` only. A deployed frontend origin is not configured yet.
@@ -62,4 +64,4 @@ Six products and their published ingredient lists are in Neon. Ingredient safety
 
 ## Next immediate task
 
-Research ingredient function, safety, and animal origin from independent sources. Do not fill those fields from the brand product pages alone.
+Connect the React catalogue screens to `GET /api/products` and `GET /api/products/:slug/ingredients`. Keep null safety fields empty in the UI.
