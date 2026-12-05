@@ -1,0 +1,201 @@
+{
+  "accessed_at": "2026-12-05",
+  "ingredients": [
+    {
+      "inci_name": "Tocopheryl Acetate",
+      "common_name": "tocopheryl acetate",
+      "function": "The 2014 CIR final amended report says most tocopherols, including tocopheryl acetate, are reported to function in cosmetics as antioxidants or skin-conditioning agents. A reported function is not a safety conclusion and was not measured in any product stored here.",
+      "plain_language_explanation": "Tocopheryl acetate is one of 14 tocopherols and tocotrienols in the CIR report released on 4 April 2014. The report does not say whether the tocopheryl acetate in a stored product is synthetic or obtained from a plant oil, and it does not give the concentration in any product in this catalogue.",
+      "safety_information": "The CIR Expert Panel concluded that tocopheryl acetate and the other named tocopherols and tocotrienols are safe in the present practices of use and concentration described in that assessment. That wording is limited to the uses and concentrations the panel reviewed. It is not a finding that every product containing tocopheryl acetate is safe, and it was not applied to the formulas stored here. The report also does not establish whether the material in these products is animal-derived.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: Safety Assessment of Tocopherols and Tocotrienols as Used in Cosmetics, 4 April 2014",
+          "source_url": "https://www.cir-safety.org/sites/default/files/tocoph032014FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported antioxidant and skin-conditioning functions and the conclusion limited to the practices of use and concentration in that assessment. It does not report the concentration or origin of tocopheryl acetate in any product stored here."
+        }
+      ]
+    },
+    {
+      "inci_name": "Polysorbate 20",
+      "common_name": "polysorbate 20",
+      "function": "The 2015 CIR final amended report defines polysorbate 20 as a mixture of laurate esters of sorbitol and sorbitol anhydrides, consisting predominantly of the monoester, condensed with approximately 20 moles of ethylene oxide. It reports the functions fragrance ingredient, surfactant emulsifying agent, and surfactant solubilizing agent. Those are reported functions, not a test of a product stored here.",
+      "plain_language_explanation": "Polysorbate 20 is one of the polysorbates named in the CIR report released on 10 July 2015. The laurate portion can come from more than one source. This record does not establish which source was used in the stored products, and it does not give a concentration.",
+      "safety_information": "The CIR Expert Panel concluded that the listed polysorbates, including polysorbate 20, are safe in cosmetics when formulated to be non-irritating. That conclusion supersedes the 1984, 2000, and 2001 CIR assessments and is conditional. The panel said polysorbate 20, polysorbate 65, and polysorbate 80 enhanced dermal absorption of a drug in hairless-mouse skin, and it cautioned formulators when absorption of another ingredient matters, especially in products intended for infants. It also said procedures should continue to limit 1,4-dioxane and ethylene oxide impurities, and that pesticide residues and heavy metals that may be present in coconut-derived material should be limited by good manufacturing practice. Whether any product stored here meets those conditions was not assessed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: Safety Assessment of Polysorbates as Used in Cosmetics, 10 July 2015",
+          "source_url": "https://cir-safety.org/sites/default/files/PSorba_062015_FR_0.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the chemical description, the reported functions, the non-irritating formulation condition, the absorption caution, and the impurity cautions. It does not assess a finished product in this catalogue or the origin of its laurate portion."
+        }
+      ]
+    },
+    {
+      "inci_name": "CI 42090",
+      "common_name": "colour index 42090",
+      "function": "Annex IV of Regulation (EC) No 1223/2009 lists colour index number 42090 as a blue colorant. Colouring a cosmetic is the role of a listed colorant. That listing was not checked against the amount or purity of CI 42090 in any product stored here. A separate catalogue row, Brilliant Blue FCF C.I. No. 42090, was not treated as the same record.",
+      "plain_language_explanation": "CI 42090 is the colour-index number in Annex IV, entry 63. The UK publication of that annex gives the chemical name as the disodium inner salt of the named benzenemethanaminium dye, EC number 223-339-8, and colour blue. FDA's regulation for FD&C Blue No. 1 describes the same colour family. Neither source shows that the colour in a stored product is a certified batch or meets the EU purity criteria.",
+      "safety_information": "Annex IV, entry 63, allows this colorant with the condition that purity criteria are those set out in Commission Directive 95/45/EC for E 133. The entry read on 2026-12-05 does not state a maximum concentration. FDA's 21 CFR 74.2101 says FD&C Blue No. 1 may be safely used for coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with current good manufacturing practice, and that all batches shall be certified. Those permissions depend on identity, purity, and certification conditions that were not checked for the products stored here. This row is not a finding that a finished product is safe.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex IV, entry 63, colour index 42090",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/IV",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex IV accessed 2026-12-05. The EUR-Lex consolidated HTML did not load. This page supports entry 63: colour index 42090, blue, EC number 223-339-8, and the E 133 purity condition. It does not show the purity or concentration in a stored product."
+        },
+        {
+          "source_title": "21 CFR 74.2101, FD&C Blue No. 1",
+          "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-74/subpart-C/section-74.2101",
+          "source_type": "color_additive_regulation",
+          "notes": "eCFR text accessed 2026-12-05. Supports the cosmetic-use permission for FD&C Blue No. 1, including eye-area use, when the identity, good-manufacturing-practice, and batch-certification conditions are met. It does not show that a stored product uses a certified batch."
+        }
+      ]
+    },
+    {
+      "inci_name": "Phenoxyethanol (and) Ethylhexylglycerin",
+      "common_name": "phenoxyethanol and ethylhexylglycerin blend",
+      "function": "This stored row is one combined list entry. It was not split. SCCS/1575/16 treats 2-phenoxyethanol as a preservative. The 2011 CIR report says ethylhexylglycerin is reported to function as a deodorant agent and a miscellaneous skin-conditioning agent. The CIR report also records that a trade material was reported to enhance preservatives such as phenoxyethanol. None of those statements gives the ratio in this stored entry or the role of the blend in a product stored here. A separate row spelled with an ampersand was not updated.",
+      "plain_language_explanation": "The catalogue keeps Phenoxyethanol (and) Ethylhexylglycerin as one ingredient name because the published list presented it as one entry. Sources describe the two named substances separately. They do not describe the proportion used in the products stored here, and they do not show that this entry is a particular marketed preservative blend.",
+      "safety_information": "SCCS/1575/16, adopted on 6 October 2016, says 2-phenoxyethanol is safe as a preservative at a maximum concentration of 1.0% on the information provided. It says a margin of safety of about 50 for children covers children who may be more exposed than adults, against a minimum margin of safety of 25 used for this substance, and that the opinion does not consider exposure from sources other than cosmetics. The 2011 CIR report concluded that ethylhexylglycerin and the other listed alkyl glyceryl ethers are safe in the present practices of use and concentration described in that assessment. The panel also said a skin-penetration effect reported for isostearyl glyceryl ether should be considered when formulating products that contain alkyl glyceryl ethers. Neither conclusion is a test of this combined entry, and neither gives the concentration of either substance in a product stored here.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on phenoxyethanol, SCCS/1575/16",
+          "source_url": "https://health.ec.europa.eu/publications/phenoxyethanol_en",
+          "source_type": "scientific_committee_opinion",
+          "notes": "SCCS conclusion page accessed 2026-12-05. Supports the preservative role and the 1.0% maximum for 2-phenoxyethanol, the child margin-of-safety statement, and the exclusion of non-cosmetic exposure. It does not assess ethylhexylglycerin or the ratio in this stored blend."
+        },
+        {
+          "source_title": "CIR final report: Safety Assessment of Alkyl Glyceryl Ethers as Used in Cosmetics, 19 December 2011",
+          "source_url": "https://www.cir-safety.org/sites/default/files/ethylh122011finalx.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported deodorant and skin-conditioning functions for ethylhexylglycerin and the conclusion limited to the practices of use and concentration in that assessment. It does not give the amount of ethylhexylglycerin in this stored blend."
+        }
+      ]
+    },
+    {
+      "inci_name": "Fragrance",
+      "common_name": "fragrance mixture",
+      "function": "Fragrance on a product list is a name for a fragrance mixture. IFRA describes standards for fragrance materials. The stored name does not identify the materials in the mixture, and it is not evidence of what the mixture does in a finished product. This row was not merged with Perfume or with IFRA Certified Fragrance.",
+      "plain_language_explanation": "The word Fragrance does not reveal the materials inside it. It also does not show that a product is fragrance-free. IFRA Standards can limit, restrict, or ban particular fragrance materials, but a listing that uses this word is not an IFRA conformity certificate and does not show that those standards were met.",
+      "safety_information": "IFRA says its Standards are a risk-management system for fragrance materials, that final responsibility for placing safe products on the market rests with companies, and that a conformity certificate attests to compliance with the Standards but does not replace a safety assessment. IFRA also says the Standards are voluntary and do not exempt companies from national or local regulations. None of that identifies the materials in the Fragrance rows stored here, and none of it is a safety conclusion for a finished product.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "IFRA Standards",
+          "source_url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the description of the Standards as limits, restrictions, or bans for certain fragrance materials, and the statement that companies remain responsible for safe products. It does not identify the materials in this catalogue row."
+        },
+        {
+          "source_title": "IFRA: understanding the Standards",
+          "source_url": "https://ifrafragrance.org/understanding-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the statements that a conformity certificate does not replace a safety assessment and that the Standards are voluntary and do not replace applicable regulations. It does not prove that a stored product follows the Standards."
+        }
+      ]
+    },
+    {
+      "inci_name": "Xanthan Gum",
+      "common_name": "xanthan gum",
+      "function": "The 2012 CIR final report defines xanthan gum as a high-molecular-weight heteropolysaccharide produced by pure-culture fermentation of a carbohydrate with Xanthomonas campestris. It reports the functions binder, emulsion stabilizer, miscellaneous skin-conditioning agent, surfactant emulsifying agent, and aqueous viscosity-increasing agent. Those reported functions were not measured in a product stored here. Rows that mention xanthan gum inside a longer blend were not updated.",
+      "plain_language_explanation": "Xanthan gum is one of the microbial polysaccharide gums in the CIR report released on 5 October 2012. The fermentation description identifies the ingredient as assessed. It does not prove how the xanthan gum in a stored product was produced, and it does not give a concentration.",
+      "safety_information": "The CIR Expert Panel concluded that xanthan gum and the other listed microbial polysaccharide gums are safe in the present practices of use and concentration in cosmetics. The panel noted one report that 5% aqueous xanthan gum caused irritation, but it said study details were missing and that this was the only irritation finding among the studies it considered. The conclusion remains limited to the practices of use and concentration in the assessment. It was not applied to a finished product stored here, and the production method of the material in that product remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Safety Assessment of Microbial Polysaccharide Gums as Used in Cosmetics, 5 October 2012",
+          "source_url": "https://www.cir-safety.org/sites/default/files/microb092012rep.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the fermentation definition, the reported functions, and the conclusion limited to the practices of use and concentration in the assessment. It does not identify the batch used in a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "D-Panthanol",
+      "common_name": "stored spelling; not renamed to panthenol",
+      "function": "The CIR final report released on 9 March 2018 says panthenol is reported to function as a hair-conditioning agent, a humectant skin-conditioning agent, and a solvent. The report uses the spellings Panthenol and D-Panthenol. The stored catalogue name is D-Panthanol. That name was not changed, and no test shows that the material in the stored products is panthenol. Commission Implementing Decision (EU) 2022/677 lists PANTHENOL and does not list D-PANTHANOL.",
+      "plain_language_explanation": "D-Panthanol is the exact name stored from the published product lists. There is no separate Panthenol row, and the two names were not merged. The CIR report is about panthenol and related substances. It is the nearest recognised safety assessment, not proof that this spelling is that substance.",
+      "safety_information": "The CIR panel concluded that panthenol and six related ingredients are safe in cosmetics in the present practices of use and concentration described in that assessment. It also said these ingredients may contain residual amines that could form N-nitroso compounds, and that they should not be used in cosmetic products where N-nitroso compounds may be formed. The report records uncommon positive patch tests and case reports for panthenol or D-panthenol, and the panel still described the sensitization potential as minimal. Those statements apply to the ingredients named in the report. They were not confirmed for the material listed as D-Panthanol in this catalogue, and no concentration in a stored product is known.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Safety Assessment of Panthenol, Pantothenic Acid, and Derivatives as Used in Cosmetics, 9 March 2018",
+          "source_url": "https://www.cir-safety.org/sites/default/files/pants122017FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported functions and the qualified conclusion for panthenol, including the N-nitroso caution. It uses the spelling D-Panthenol, not the stored spelling D-Panthanol, and it does not identify the material in a stored product."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2022/677, glossary of common ingredient names",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022D0677",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary PDF accessed 2026-12-05. Entry 18923 is PANTHENOL. D-PANTHANOL was not found. The glossary lists names for labelling and is not an authorisation or safety assessment."
+        }
+      ]
+    },
+    {
+      "inci_name": "Sodium Lactate",
+      "common_name": "sodium lactate",
+      "function": "Commission Decision 2006/257/EC lists sodium lactate with the functions buffering and humectant, CAS numbers in that entry beginning 72-17-3, and EC number 200-772-0. That inventory was later replaced for labelling by a glossary that lists the name but does not state functions. The stored function is the 2006 inventory text, not a measurement of a product in this catalogue.",
+      "plain_language_explanation": "Sodium lactate is the sodium salt of lactic acid. FDA's 2005 alpha hydroxy acid guidance names sodium lactate among the lactic acid salts included in the safety reviews it discusses. The concentration and pH in the products stored here are not known. This row was not merged with Lactic Acid.",
+      "safety_information": "FDA says evidence suggests that topically applied cosmetics containing alpha hydroxy acids may increase skin sensitivity to the sun during use and for up to a week afterward, which may increase the chance of sunburn. FDA recommends a sunburn-alert statement. The guidance says guidance documents do not establish legally enforceable responsibilities. FDA says much of the clinical evidence used glycolic acid and that it believes other alpha hydroxy acids used in cosmetics may have the same effect. FDA quotes the 1998 CIR conclusion that glycolic and lactic acid, their common salts, and their simple esters are safe at up to 10% and a final formulation pH of at least 3.5 when formulated to avoid increasing sun sensitivity or when directions include daily sun protection, and safe in salon products at up to 30% and pH of at least 3.0 for brief rinsing use by trained professionals with daily sun protection. Those concentration and pH conditions were not checked for sodium lactate in any product stored here. The source of the sodium lactate is unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "FDA guidance: labeling for cosmetics containing alpha hydroxy acids",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-labeling-cosmetics-containing-alpha-hydroxy-acids",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA guidance accessed 2026-12-05. Supports the inclusion of sodium lactate among reviewed lactic acid salts, the sun-sensitivity recommendation, and the quotation of the 1998 CIR conclusion for common salts. It does not measure sodium lactate in a stored product."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for sodium lactate",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the name sodium lactate and the listed functions buffering and humectant. The later 2022 glossary keeps the name and does not carry this function text. The inventory is not a finished-product safety assessment."
+        }
+      ]
+    },
+    {
+      "inci_name": "Disodium EDTA",
+      "common_name": "disodium EDTA",
+      "function": "The 2002 CIR report says EDTA and its salts function as chelating agents in cosmetic formulations. Disodium EDTA is one of the salts named in that report. A reported chelating function is not a measurement of the stored product. Separate rows for Sodium EDTA and Ethylenediaminetetraacetic Acid were not updated.",
+      "plain_language_explanation": "Disodium EDTA is the disodium salt of ethylenediaminetetraacetic acid named in the 2002 CIR assessment. The text stored here comes from the published abstract. The full paper was not read. A 2023 re-review page was not retrieved, so it is not used as evidence. The amount in the stored product is unknown.",
+      "safety_information": "The CIR panel found that the named EDTA ingredients, including disodium EDTA, are safe as used in cosmetic formulations. The abstract also says these chelating agents are cytotoxic and weakly genotoxic, but not carcinogenic; that oral exposures to EDTA produced adverse reproductive and developmental effects in animals; and that clinical tests reported no absorption of an EDTA salt through the skin. It says the ingredients are likely to affect the passage of other chemicals into the skin because they chelate calcium, so formulators should remain aware of that when combining them with ingredients whose safety depended on limited absorption. An inhalation exposure assessment using conservative assumptions predicted a dose below that shown to produce reproductive or developmental toxicity. Those qualifications are part of the conclusion. They were not checked for the product stored here, and the abstract does not establish the origin of the material.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: Safety Assessment of EDTA and salts, 2002",
+          "source_url": "https://journals.sagepub.com/doi/10.1080/10915810290096522",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05. Supports the chelating function, the safe-as-used conclusion, and the absorption, genotoxicity, reproductive, and inhalation qualifications in the abstract. The full article text was not read."
+        }
+      ]
+    },
+    {
+      "inci_name": "Aqua",
+      "common_name": "water",
+      "function": "Commission Decision 2006/257/EC identifies Aqua as water, CAS 7732-18-5, EC 231-791-2, and lists the function solvent. Commission Implementing Decision (EU) 2022/677 still lists Aqua as a common ingredient name, entry 2344, but that glossary does not state functions. The solvent function is the 2006 inventory text. It was not measured in a product stored here, and this row was not merged with Purified Water.",
+      "plain_language_explanation": "Aqua is the labelling name the 2006 inventory identifies as water. The current glossary confirms the name and says a glossary is not a list of authorised ingredients. Neither source describes the treatment, purity, or microbiological quality of the water in a stored product.",
+      "safety_information": "The Commission says the glossary of common ingredient names does not constitute a list of ingredients authorised for use in cosmetic products. Decision 2006/257/EC identifies Aqua as water and lists it as a solvent; it does not assess a finished product. No source read for this row reports the quality of the water used in the products stored here, and the animal-derived field was left unknown because these sources do not make that determination for the material in those products.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the identity water, CAS 7732-18-5, EC 231-791-2, and the function solvent. This inventory was later replaced for labelling by a name-only glossary. It is not a finished-product safety assessment."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2022/677 and the Commission glossary notice",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022D0677",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary PDF accessed 2026-12-05. Entry 2344 is AQUA. The glossary lists labelling names and does not state a function or a safety conclusion. The Commission notice that the glossary is not an authorisation list was also read on 2026-12-05 at https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database/cosing-glossary-ingredients_en."
+        }
+      ]
+    }
+  ]
+}
