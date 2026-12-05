@@ -25,16 +25,17 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Backend health endpoint verified locally. `GET /api/health` returned success on port 5000.
 - Neon connection verified. `GET /api/health/db` is in place, and the schema setup connected to Neon.
 - Database schema created and applied on Neon. Tables: `products`, `ingredients`, `product_ingredients`, `ingredient_sources`.
-- Initial six-product catalogue seeded into `products` from the official Be Bodywise pages accessed on 2026-12-05. A second seed run left the row count at 6, with 6 unique slugs, official URLs on every row, and no rows in the ingredient tables.
+- Initial six-product catalogue seeded into `products` from the official Be Bodywise pages accessed on 2026-12-05. A second seed run left the row count at 6, with 6 unique slugs and official URLs on every row.
+- Published ingredient lists imported. Neon has 61 ingredient rows, 113 product-ingredient links, and 113 source rows. A second import added no duplicates. Every ingredient is `unknown` / `unverified`, with safety and function fields left null.
 
 ## In progress
 
-- None. Ingredient normalisation has not started.
+- None. Ingredient presence is imported. Safety and function research has not started.
 
 ## Pending milestones
 
 - Tailwind setup and frontend design.
-- Ingredient normalisation and evidence for the six products.
+- Ingredient safety, function, and animal-origin research with independent sources.
 - Product intelligence.
 - Ingredient intelligence.
 - Expectation checker.
@@ -47,13 +48,13 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-Six official products are in Neon. Ingredient tables are still empty. Frontend screens and AI features have not started.
+Six products and their published ingredient lists are in Neon. Ingredient safety and function are still empty. Frontend screens and AI features have not started.
 
 ## Known limitations and risks
 
 - The API exposes `GET /api/health` and `GET /api/health/db`. It does not yet serve the catalogue.
-- `products` has the six seeded rows. `ingredients`, `product_ingredients`, and `ingredient_sources` have zero rows. Published ingredient lists are stored only in `database/seed-products.json` for the next batch.
-- Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null. `updated_at` is refreshed when a seeded slug is updated.
+- `products` has six rows. `ingredients` has 61 rows, `product_ingredients` has 113 rows, and `ingredient_sources` has 113 rows. Source notes record presence on a brand page only. They are not safety conclusions. Combined `(and)` entries were kept as published. `Sodium lactate` was stored once as the first published spelling, `Sodium Lactate`.
+- Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null.
 - CORS allows `http://localhost:5173` only. A deployed frontend origin is not configured yet.
 - The frontend is still the Vite starter. It does not call the API.
 - AI behaviour, catalogue accuracy, and suitability guidance are undefined. Those features must not present unverified product claims or medical advice.
@@ -61,4 +62,4 @@ Six official products are in Neon. Ingredient tables are still empty. Frontend s
 
 ## Next immediate task
 
-Normalise the published ingredient lists into `ingredients`, `product_ingredients`, and `ingredient_sources`, with sources for every safety statement. Do not infer safety, vegan status, or animal origin.
+Research ingredient function, safety, and animal origin from independent sources. Do not fill those fields from the brand product pages alone.
