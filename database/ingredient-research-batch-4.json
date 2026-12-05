@@ -1,0 +1,385 @@
+{
+  "accessed_at": "2026-12-05",
+  "ingredients": [
+    {
+      "inci_name": "Diaminopyrim-idine Oxide (Aminexil )",
+      "common_name": "diaminopyrimidine oxide",
+      "function": "The current consolidated text of Regulation (EC) No 1223/2009, Annex III entry 93, lists the glossary name Diaminopyrimidine oxide and the chemical name 2,4-pyrimidinediamine, 3-oxide. The entry restricts that substance to hair products. A listing restriction is not a measured function in either hair product stored here. The stored spelling, including the hyphen break and the space before the closing parenthesis, was not changed.",
+      "plain_language_explanation": "Annex III entry 93 was read from the EUR-Lex page that identifies the current consolidated version as 18 May 2026. It was not taken from the 30 November 2009 snapshot alone. The glossary name is Diaminopyrimidine oxide, CAS 74638-76-9. The catalogue row uses a broken spelling and the parenthetical word Aminexil. Those names were not merged, and the entry does not show that the material in the stored hair products is this substance.",
+      "safety_information": "Entry 93 allows diaminopyrimidine oxide in hair products at a maximum concentration of 1.5% in the ready-for-use preparation. The row read on 2026-12-05 has no additional condition and no warning text. That maximum is a legal restriction for the named substance. It was not measured in either hair product stored here, and it is not a conclusion that a finished product is safe. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Regulation (EC) No 1223/2009, current consolidated Annex III, entry 93",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "EUR-Lex page accessed 2026-12-05. The page states that the current consolidated version is 18 May 2026. Entry 93 is 2,4-pyrimidinediamine, 3-oxide, glossary name Diaminopyrimidine oxide, CAS 74638-76-9, hair products, maximum 1,5 %. The 2009 original text was not used as the sole source. The entry does not measure a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Erythritol",
+      "common_name": "erythritol",
+      "function": "Commission Decision 2006/257/EC lists erythritol, chemical name butane-1,2,3,4-tetrol, CAS 7541-59-5 as printed, EC 231-418-3, with the function humectant/moisturising. That inventory was later replaced for labelling. The function is the 2006 inventory text, not a test of either body wash stored here.",
+      "plain_language_explanation": "The current glossary, Commission Implementing Decision (EU) 2025/1175, lists ERYTHRITOL as entry 9966 and does not state a function. That glossary applies from 30 July 2026 and is not a list of authorised ingredients. No CIR or SCCS safety opinion for erythritol was retrieved. The CAS number is quoted as the 2006 inventory prints it and was not replaced with another registry number.",
+      "safety_information": "No ingredient safety assessment for erythritol was retrieved from CIR or SCCS. The 2006 inventory identifies a chemical name and a humectant function. It does not assess irritation, concentration, or either body wash stored here. The current name-only glossary does not add a safety conclusion. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for erythritol",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory text accessed 2026-12-05. Supports the printed identity butane-1,2,3,4-tetrol, CAS 7541-59-5, EC 231-418-3, and the function humectant/moisturising. It is not a safety assessment, and it is no longer the labelling glossary."
+        },
+        {
+          "source_title": "Commission Implementing Decision (EU) 2025/1175, glossary of common ingredient names",
+          "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2025/1175/oj/eng",
+          "source_type": "labeling_glossary",
+          "notes": "Glossary page accessed 2026-12-05. Entry 9966 is the name ERYTHRITOL. The glossary does not state a function or a safety conclusion, and it is not an authorisation list."
+        }
+      ]
+    },
+    {
+      "inci_name": "Silica",
+      "common_name": "silica",
+      "function": "The 2019 CIR report assesses synthetically manufactured amorphous silica and hydrated silica. It reports the functions abrasive, absorbent, anticaking agent, bulking agent, and opacifying agent for those two ingredients. The stored name is Silica. It does not say the material is amorphous, hydrated, or synthetically manufactured, so those functions were not assigned to a roll-on stored here.",
+      "plain_language_explanation": "The CIR conclusion is limited to amorphous silica and hydrated silica made by synthetic methods. The panel said the method of manufacture mattered to the review. A catalogue row named only Silica does not establish that form. Crystalline silica and mined mineral silicates are outside this report.",
+      "safety_information": "The panel concluded that synthetically manufactured amorphous silica and hydrated silica are safe in the present practices of use and concentration described in that assessment when formulated to be non-irritating. That conclusion does not apply unless the material is one of those two forms. The stored name does not establish the form, the manufacturing method, or the concentration in either underarm roll-on. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: synthetically manufactured amorphous silica and hydrated silica, 7 October 2019",
+          "source_url": "https://www.cir-safety.org/sites/default/files/silica092019FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the functions and the non-irritating conclusion for synthetic amorphous silica and hydrated silica only. It does not identify the silica in a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Rosmarinus Officinalis (Rosemary) Leaf Extract",
+      "common_name": "rosemary leaf extract",
+      "function": "The 2014 CIR final report defines rosemary leaf extract as the extract of the leaves of Rosmarinus officinalis. It reports the functions antimicrobial agent, antioxidant, fragrance ingredient, miscellaneous skin-conditioning agent, and occlusive skin-conditioning agent. Those are reported functions, not a measurement of either hair product stored here.",
+      "plain_language_explanation": "This row names the leaf extract of Rosmarinus officinalis. The CIR report also covers other rosemary ingredients, including the leaf oil and the whole-plant extract. Those other names were not stored as this row. The plant definition was not used to mark the row as not animal-derived, because the material in the stored products was not identified.",
+      "safety_information": "The CIR Expert Panel concluded that rosemary leaf extract and the other nine named rosemary-derived ingredients are safe in the present practices of use and concentration described in that assessment when formulated to be non-sensitizing. The panel also said a finished formula may contain several botanicals with the same constituents, and that formulators should avoid reaching hazardous levels. Whether either stored hair product is non-sensitizing, and what concentration of this extract it contains, was not assessed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: Rosmarinus officinalis (rosemary)-derived ingredients, 23 June 2014",
+          "source_url": "https://www.cir-safety.org/sites/default/files/rosmar062014FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the leaf-extract definition, the reported functions, the non-sensitizing condition, and the botanical-mixture caution. It does not give the concentration in a stored product."
+        }
+      ]
+    },
+    {
+      "inci_name": "Aqua (and) Sodium Benzoate (and) Potassium Sorbate",
+      "common_name": "water, sodium benzoate, and potassium sorbate blend",
+      "function": "This stored row is one combined list entry and was not split. Decision 2006/257/EC identifies Aqua as water and lists the function solvent. Annex V entry 1 lists benzoic acid and its sodium salt, glossary name sodium benzoate, as a preservative. Annex V entry 4 lists potassium sorbate among the salts of hexa-2,4-dienoic acid as a preservative. None of those entries gives the ratio of the three names or the role of the mixture in a roll-on stored here.",
+      "plain_language_explanation": "The catalogue keeps Aqua, sodium benzoate, and potassium sorbate together in one row. Each name has its own regulatory entry. The amount of each name in the mixture is not stated. A separate Aqua row was not changed by this update, and this blend was not treated as that row.",
+      "safety_information": "Annex V entry 1 limits benzoic acid and sodium benzoate to 2.5% as acid in rinse-off products except oral products, 1.7% as acid in oral products, and 0.5% as acid in leave-on products. Annex V entry 4 limits sorbic acid and its salts, including potassium sorbate, to 0.6% as acid. Those are preservative restrictions for the named substances. They do not state the ratio in this blend, they do not show that either underarm roll-on meets the limits, and they are not a safety conclusion for the finished mixture. The 2006 inventory identifies Aqua as water and does not assess the blend. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex V, entries 1 and 4",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/V",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex V accessed 2026-12-05. Supports the preservative limits for sodium benzoate and for potassium sorbate. It does not give the ratio in this stored blend or show that a stored product meets the limits."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the identity of the Aqua name in this blend as water, with the listed function solvent. It does not assess sodium benzoate, potassium sorbate, or the mixture."
+        }
+      ]
+    },
+    {
+      "inci_name": "Glycolic Acid",
+      "common_name": "glycolic acid",
+      "function": "The FDA alpha hydroxy acid guidance and the 1998 CIR conclusion reaffirmed on 13 December 2013 concern glycolic acid used in cosmetic products. A reported use as an alpha hydroxy acid is not a measurement of the 5% body wash stored here, and it is not a safety conclusion by itself.",
+      "plain_language_explanation": "Glycolic acid is one of the alpha hydroxy acids named in the FDA guidance and in the CIR conclusion that the panel reaffirmed in 2013. The guidance says the sunburn-alert recommendation is not legally binding. The concentration and pH of the stored body wash were not measured.",
+      "safety_information": "The CIR panel reaffirmed that glycolic and lactic acid, their common salts, and their simple esters are safe in cosmetic products at concentrations of 10% or less, at a final formulation pH of 3.5 or higher, when formulated to avoid increasing sun sensitivity or when directions include daily sun protection. Salon use is described separately, at 30% or less and pH 3.0 or higher, for brief professional rinse-off with daily sun protection. The panel said a mouse photocarcinogenicity study with up to 10% glycolic acid supported not reopening the 1998 report. Those conditions were not checked for the stored body wash. The FDA guidance is not a finding that this product is safe.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "FDA guidance: labeling for cosmetics containing alpha hydroxy acids",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-labeling-cosmetics-containing-alpha-hydroxy-acids",
+          "source_type": "regulatory_guidance",
+          "notes": "FDA guidance accessed 2026-12-05. Names glycolic acid among the alpha hydroxy acids discussed and says the sunburn-alert labeling recommendation is not legally binding. It does not measure the stored body wash."
+        },
+        {
+          "source_title": "CIR post-meeting announcement, 13 December 2013, alpha hydroxy acids",
+          "source_url": "https://www.cir-safety.org/sites/default/files/Dec2013%20postmeeting%20announcement_ljg%20-%20final%20for%20posting.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "CIR announcement accessed 2026-12-05. Records the reaffirmation of the 1998 glycolic and lactic acid conclusion, including the concentration, pH, and sun-protection conditions, and the note on the mouse study with up to 10% glycolic acid. It does not assess the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Citric Acid",
+      "common_name": "citric acid",
+      "function": "The 2012 CIR report says citric acid is reported to function as a pH adjuster, a chelating agent, or a fragrance ingredient. Those are reported functions, not a measurement of the body wash stored here. The report says citric acid is chemically distinct from glycolic and lactic acid, so the alpha hydroxy acid conclusion for those acids was not copied onto this row.",
+      "plain_language_explanation": "Citric acid in the CIR report is a tricarboxylic acid. The panel treated it separately from the glycolic and lactic acid review. This row was not merged with Sodium Citrate.",
+      "safety_information": "The CIR Expert Panel concluded that citric acid, the named inorganic citrate salts, and the named alkyl citrate esters are safe in the present practices of use and concentration. The discussion says repeated-insult patch testing at the highest reported leave-on concentration of 4% citric acid showed no irritation and no sensitization in that test, and that this suggested the ingredients would not be irritants in formulation. That test is not the concentration in the stored body wash, and the conclusion was not applied to the finished product. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: citric acid, inorganic citrate salts, and alkyl citrate esters, 27 March 2012",
+          "source_url": "https://cir-safety.org/sites/default/files/citric032012FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported functions, the distinction from glycolic and lactic acid, and the conclusion limited to the practices of use and concentration in the assessment. It does not assess the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Sodium Citrate",
+      "common_name": "sodium citrate",
+      "function": "The 2012 CIR report defines sodium citrate as the trisodium salt of citric acid and reports the functions pH adjuster, chelating agent, and fragrance ingredient. Those are reported functions, not a measurement of the body wash stored here. This row was not merged with Citric Acid.",
+      "plain_language_explanation": "Sodium citrate is one of the inorganic citrate salts in the same CIR report as citric acid. The report gives CAS 68-04-2 for the anhydrous salt and CAS 6132-04-3 for the dihydrate. The stored name does not say which form is used.",
+      "safety_information": "The CIR conclusion that the named citrate salts are safe in the present practices of use and concentration includes sodium citrate. The panel focused on dermal effects because several of these salts, including sodium citrate, are GRAS direct food additives. That food status is not a cosmetic test of the stored body wash, and the report does not give the concentration used in that wash. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: citric acid, inorganic citrate salts, and alkyl citrate esters, 27 March 2012",
+          "source_url": "https://cir-safety.org/sites/default/files/citric032012FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the trisodium-salt definition, the reported functions, and the inclusion of sodium citrate in the group conclusion. It does not identify the hydrate form or the concentration in the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Kojic Acid",
+      "common_name": "kojic acid",
+      "function": "SCCS/1637/21 considers kojic acid as a skin-lightening agent in cosmetic products. A reported skin-lightening use is not a measurement of the underarm roll-on stored here, and it is not by itself a safety conclusion.",
+      "plain_language_explanation": "The SCCS opinion is about topical kojic acid, CAS 501-30-4. It does not include kojic acid esters or other derivatives. The stored product is an underarm roll-on. The opinion does not give the kojic acid concentration in that product.",
+      "safety_information": "The SCCS corrigendum of 10 June 2022 says that, considering concerns about potential endocrine-disrupting properties, kojic acid is safe when used as a skin-lightening agent in cosmetic products at concentrations of up to 1%. It also says kojic acid is sometimes added to peeling agents, and a weakened skin barrier may be of additional concern because of greater dermal absorption. Only topical cosmetic use was considered. The 1% figure was not measured in the stored roll-on, and the opinion is not a finished-product conclusion. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on kojic acid, SCCS/1637/21, corrigendum",
+          "source_url": "https://health.ec.europa.eu/system/files/2023-08/sccs_o_259.pdf",
+          "source_type": "scientific_committee_opinion",
+          "notes": "SCCS corrigendum accessed 2026-12-05. Supports the up-to-1% skin-lightening statement, the endocrine-property concern, the weakened-barrier absorption qualification, and the exclusion of non-topical uses and derivatives. It does not give the concentration in the stored roll-on."
+        }
+      ]
+    },
+    {
+      "inci_name": "Sodium Lauroyl Sarcosinate",
+      "common_name": "sodium lauroyl sarcosinate",
+      "function": "The 2016 CIR report says the acyl sarcosines and sarcosinate salts are reported to function as hair-conditioning agents, and most also as cleansing surfactants. Sodium lauroyl sarcosinate is one of the salts named in the conclusion. Those reported functions were not measured in the body wash stored here.",
+      "plain_language_explanation": "Sodium lauroyl sarcosinate is the sodium salt of an amide made from a fatty acyl residue and sarcosine. The report discusses penetration enhancement particularly for lauroyl sarcosine, the free acid. That sentence was not copied onto this salt as if the report had made the same finding for the salt.",
+      "safety_information": "The CIR Expert Panel concluded that sodium lauroyl sarcosinate and the other named acyl sarcosines and salts are safe as used in cosmetics when formulated to be non-irritating. The panel also said these ingredients should not be used in cosmetic products in which N-nitroso compounds can be formed, because sarcosine can be nitrosated. Whether the stored body wash is non-irritating, and whether N-nitroso compounds can be formed in it, was not assessed. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: fatty acyl sarcosines and sarcosinate salts, 14 November 2016",
+          "source_url": "https://www.cir-safety.org/sites/default/files/sarcos092016FAR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported functions, the non-irritating condition, and the N-nitroso caution for sodium lauroyl sarcosinate. It does not assess the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "PEG-40 Hydrogenated Castor Oil",
+      "common_name": "PEG-40 hydrogenated castor oil",
+      "function": "The 2013 CIR report defines PEG-40 hydrogenated castor oil as a polyethylene glycol derivative of hydrogenated castor oil with an average of 40 moles of ethylene oxide. PEGylated castor oils are reported to function primarily as emulsifying or solubilizing surfactants. Those functions were not measured in the roll-on stored here. The longer Procapil blend row was not updated by this ingredient's conclusion.",
+      "plain_language_explanation": "This row is the single ingredient PEG-40 hydrogenated castor oil. It is a mixture of etherification and esterification products, not one pure chemical. The castor-oil definition was not used to set animal-derived status, because the material in the stored product was not identified.",
+      "safety_information": "The CIR Expert Panel concluded that PEG-40 hydrogenated castor oil and the other listed PEGylated oils are safe in the present practices of use and concentration when formulated to be non-irritating. The panel said ingredients with a PEG moiety may contain ethylene oxide and trace 1,4-dioxane, and that those impurities should be removed before blending. It also said some of these ingredients can increase penetration of other ingredients. Those conditions were not checked for the stored roll-on. The conclusion does not cover the separate Procapil blend row.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: PEGylated oils, 18 January 2013",
+          "source_url": "https://www.cir-safety.org/sites/default/files/pegoil122012final_faa-final%20for%20posting.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the definition, the surfactant function, the non-irritating condition, and the ethylene oxide, 1,4-dioxane, and penetration cautions. It does not assess the stored roll-on or the Procapil blend."
+        }
+      ]
+    },
+    {
+      "inci_name": "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+      "common_name": "acrylates/C10-30 alkyl acrylate crosspolymer",
+      "function": "The 2019 CIR report says film former is the most commonly reported function for this family of acrylates copolymers, and that many also function as viscosity-increasing agents. Those are family-level reported functions. They were not measured in the body wash stored here.",
+      "plain_language_explanation": "The report includes this crosspolymer among 126 acrylates copolymers. One printed line of the conclusion list omits the space after C10-30. The introduction uses the spaced name that matches the stored row. The stored name was not changed. A separate row spelled Acrylate Copolymer was not updated.",
+      "safety_information": "The panel concluded that the 126 named acrylates copolymers are safe in the present practices of use and concentration when formulated to be non-irritating. For this crosspolymer, the report says the data were insufficient when it is polymerized in benzene, and the assessment addresses it only when polymerized in other solvents. The solvent used for the material in the stored body wash is unknown. The report also says undiluted Acrylates/C10-30 Alkyl Acrylate Crosspolymer was a borderline irritant in unrinsed rabbit eyes. That finding was not applied to the finished wash.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: acrylates copolymers, 23 January 2019",
+          "source_url": "https://www.cir-safety.org/sites/default/files/acryco122018FAR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the family functions, the non-irritating conclusion, the benzene-polymerization limit, and the undiluted rabbit-eye finding. It does not identify the polymerization solvent or the concentration in the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Aloe Barbadensis (Aloevera) Leaf Extract",
+      "common_name": "aloe barbadensis leaf extract",
+      "function": "The 2007 CIR abstract says aloe-derived ingredients, including Aloe Barbadensis Leaf Extract, function primarily as skin-conditioning agents. The stored name adds the parenthetical spelling Aloevera. That spelling was not changed. The reported function was not measured in the body wash stored here.",
+      "plain_language_explanation": "The abstract distinguishes the inner leaf gel from the bitter latex in the outer part of the leaf. The latex contains anthraquinones. The stored name says leaf extract and does not say whether the material is gel, latex, or a mixture. The plant description was not used to mark this row as not animal-derived.",
+      "safety_information": "The abstract says the panel concluded that anthraquinone levels in Aloe barbadensis extracts can conform to an industry limit of 50 ppm, and that anthraquinone levels in aloe-derived cosmetic ingredients should not exceed 50 ppm regardless of species. It also says anthraquinones are phototoxic, while several clinical studies of Aloe barbadensis preparations showed no phototoxicity, and it records case reports of eczema, contact urticaria, and dermatitis. The full paper was not read. The anthraquinone level and the concentration in the stored body wash are unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: aloe-derived ingredients, 2007",
+          "source_url": "https://journals.sagepub.com/doi/10.1080/10915810701351186",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05. Supports the skin-conditioning function, the 50 ppm anthraquinone limit, and the phototoxicity and case-report qualifications. The full article was not read, and the abstract does not identify the material in the stored body wash."
+        }
+      ]
+    },
+    {
+      "inci_name": "Sodium EDTA",
+      "common_name": "sodium EDTA",
+      "function": "The 2002 CIR abstract says EDTA and its salts function as chelating agents. Sodium EDTA is a salt named in that assessment. A reported chelating function is not a measurement of the body wash stored here. The Disodium EDTA and Ethylenediaminetetraacetic Acid rows were not changed.",
+      "plain_language_explanation": "Sodium EDTA is a separate catalogue row from disodium EDTA and from the free acid. The text stored here comes from the same published abstract used for those other rows. The full paper was not read. The amount in the stored wash is unknown.",
+      "safety_information": "The abstract says the named EDTA ingredients are safe as used in cosmetic formulations. It also says these chelating agents are cytotoxic and weakly genotoxic but not carcinogenic, that oral EDTA exposures produced adverse reproductive and developmental effects in animals, and that clinical tests reported no absorption of an EDTA salt through the skin. It says chelation of calcium can change the passage of other chemicals into the skin. An inhalation estimate using conservative assumptions was below the dose that produced reproductive or developmental toxicity. Those qualifications were not checked for the stored body wash. Animal-derived status remains unknown.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: Safety Assessment of EDTA and salts, 2002",
+          "source_url": "https://journals.sagepub.com/doi/10.1080/10915810290096522",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05. Supports the chelating function and the qualified safe-as-used statement for the EDTA ingredients named in the abstract. The full article was not read. This source is attached to the Sodium EDTA row only for this batch."
+        }
+      ]
+    },
+    {
+      "inci_name": "Brilliant Blue FCF C.I. No. 42090",
+      "common_name": "brilliant blue FCF, colour index 42090",
+      "function": "Annex IV entry 63 lists colour index 42090 as a blue colorant. The stored name adds the words Brilliant Blue FCF to that colour-index number. Colouring a cosmetic is the role of a listed colorant. The listing was not checked against the colour in the body wash stored here. The separate CI 42090 row was not changed.",
+      "plain_language_explanation": "This row is not the CI 42090 row. Both names point at colour index 42090, and they were kept separate. Annex IV and the FDA regulation describe the colorant. Neither source shows the colour actually used in the stored body wash, and neither shows that the batch in that wash was certified.",
+      "safety_information": "Annex IV entry 63 allows colour index 42090 when the purity criteria are those set out in Commission Directive 95/45/EC for E 133. The entry read on 2026-12-05 does not state a maximum concentration. FDA 21 CFR 74.2101 says FD&C Blue No. 1 may be used for coloring cosmetics generally, including the eye area, in amounts consistent with good manufacturing practice, and that all batches shall be certified. Those are conditions for the colorant. They were not shown to be met by the stored body wash.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "Regulation (EC) No 1223/2009, Annex IV, entry 63, colour index 42090",
+          "source_url": "https://www.legislation.gov.uk/eur/2009/1223/annex/IV",
+          "source_type": "cosmetics_regulation_annex",
+          "notes": "UK publication of Annex IV accessed 2026-12-05. Supports entry 63 for colour index 42090, blue, and the E 133 purity condition. It does not show the purity or amount in the stored body wash, and it does not merge this row with CI 42090."
+        },
+        {
+          "source_title": "21 CFR 74.2101, FD&C Blue No. 1",
+          "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-74/subpart-C/section-74.2101",
+          "source_type": "color_additive_regulation",
+          "notes": "eCFR text accessed 2026-12-05. Supports the cosmetic-use permission and the batch-certification condition for FD&C Blue No. 1. It does not show that the stored body wash uses a certified batch."
+        }
+      ]
+    },
+    {
+      "inci_name": "Phenoxyethanol & Ethylhexylglycerin",
+      "common_name": "phenoxyethanol and ethylhexylglycerin blend",
+      "function": "This stored row is one combined entry and was not split. SCCS/1575/16 treats 2-phenoxyethanol as a preservative. The 2011 CIR report says ethylhexylglycerin is reported to function as a deodorant agent and a miscellaneous skin-conditioning agent. Neither source gives the ratio in this ampersand entry. The separate row spelled with (and) was not changed.",
+      "plain_language_explanation": "The ampersand spelling is a different catalogue row from Phenoxyethanol (and) Ethylhexylglycerin. The same two component assessments were read for this row. They still do not establish the mixture ratio or the safety of the finished blend in the stored body wash.",
+      "safety_information": "SCCS/1575/16 says 2-phenoxyethanol is safe as a preservative at a maximum concentration of 1.0%. It gives a child margin of safety of about 50 against a minimum of 25, and it excludes exposure from sources other than cosmetics. The CIR report concluded that ethylhexylglycerin and the other listed alkyl glyceryl ethers are safe in the present practices of use and concentration in that assessment, and it said a penetration effect reported for isostearyl glyceryl ether should be considered for alkyl glyceryl ethers. Those are component findings. They do not state the ratio of this blend and they do not assess the finished body wash.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "SCCS opinion on phenoxyethanol, SCCS/1575/16",
+          "source_url": "https://health.ec.europa.eu/publications/phenoxyethanol_en",
+          "source_type": "scientific_committee_opinion",
+          "notes": "SCCS conclusion page accessed 2026-12-05. Supports the preservative role and the 1.0% maximum for 2-phenoxyethanol. It does not assess ethylhexylglycerin or the ratio in this ampersand row."
+        },
+        {
+          "source_title": "CIR final report: alkyl glyceryl ethers, 19 December 2011",
+          "source_url": "https://www.cir-safety.org/sites/default/files/ethylh122011finalx.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported functions and the qualified conclusion for ethylhexylglycerin. It does not give the amount in this stored blend."
+        }
+      ]
+    },
+    {
+      "inci_name": "IFRA Certified Fragrance",
+      "common_name": "fragrance mixture",
+      "function": "The stored name is a fragrance listing plus the words IFRA Certified. IFRA describes standards for fragrance materials. The name does not identify the materials in the mixture, and the word Certified on a product list is not evidence that this product holds an IFRA certificate. This row was not merged with Perfume or Fragrance.",
+      "plain_language_explanation": "A fragrance name does not reveal its components and does not show that a product is fragrance-free. IFRA says a conformity certificate attests to compliance with the Standards and does not replace a safety assessment. No certificate for the stored body wash was retrieved.",
+      "safety_information": "IFRA says its Standards can limit, restrict, or ban particular fragrance materials, that companies remain responsible for safe products, and that the Standards are voluntary and do not replace national or local law. None of that identifies the materials in this row, none of it proves that the stored body wash is certified, and none of it is a safety conclusion for that product.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "IFRA Standards",
+          "source_url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the description of the Standards and the statement that companies remain responsible for safe products. It does not identify the materials in this row or certify the stored body wash."
+        },
+        {
+          "source_title": "IFRA: understanding the Standards",
+          "source_url": "https://ifrafragrance.org/understanding-standards",
+          "source_type": "industry_standard",
+          "notes": "IFRA page accessed 2026-12-05. Supports the statements that a conformity certificate does not replace a safety assessment and that the Standards are voluntary. It does not prove that the stored product is certified."
+        }
+      ]
+    },
+    {
+      "inci_name": "1,2- Propandiol",
+      "common_name": "stored spelling; nearest identity 1,2-propanediol",
+      "function": "The 2018 CIR alkane-diol report refers to propylene glycol as 1,2-propanediol and says that ingredient was previously found safe when formulated to be non-irritating. The 2012 propylene glycol abstract says propylene glycol functions as a skin-conditioning agent, viscosity-decreasing agent, solvent, and fragrance ingredient. The stored spelling is 1,2- Propandiol. It was not renamed, and it was not merged with Propylene Glycol or with Propanediol.",
+      "plain_language_explanation": "The 2018 final report prints both Propylene Glycol (aka 1,2propanediol) and Propylene Glycol (1,2-propanediol). The stored name has a space after the hyphen and omits the e in propanediol. That is a spelling difference, not a laboratory identification of the liquid in the stored body wash. Propanediol in the same 2018 report is 1,3-propanediol, a different isomer, and that conclusion was not applied here.",
+      "safety_information": "The 2012 abstract says propylene glycol is generally nontoxic and noncarcinogenic, that clinical studies showed no dermal sensitization at use concentrations, and that irritation concerns remained. It concludes that propylene glycol, tripropylene glycol, and PPGs of 3 or more units are safe as used when formulated to be non-irritating. That conclusion is the propylene glycol assessment. It is applied here only because the 2018 report identifies propylene glycol as 1,2-propanediol. It was not confirmed by analysis of the stored body wash, and the abstract does not give the concentration in that wash.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report: alkane diols, 13 June 2018",
+          "source_url": "https://www.cir-safety.org/sites/default/files/aldiol032018FR.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the identity statement that propylene glycol is 1,2-propanediol and the statement that propanediol in that report is 1,3-propanediol. It does not reassess propylene glycol, and it does not use the stored spelling 1,2- Propandiol."
+        },
+        {
+          "source_title": "CIR safety assessment abstract: propylene glycol, tripropylene glycol, and PPGs, 2012",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/23064775/",
+          "source_type": "published_safety_assessment",
+          "notes": "PubMed abstract accessed 2026-12-05. Supports the reported functions and the non-irritating conclusion for propylene glycol. The abstract does not print the synonym 1,2-propanediol. The full paper was not read."
+        }
+      ]
+    },
+    {
+      "inci_name": "Acacia Senegal Gum (and) Xanthan Gum",
+      "common_name": "acacia senegal gum and xanthan gum blend",
+      "function": "This stored row is one combined entry and was not split. The 2026 CIR report says Acacia Senegal Gum is reported to function as an adhesive, binder, emulsion stabilizer, film former, and fragrance ingredient. The 2012 CIR report says xanthan gum functions as a binder, emulsion stabilizer, miscellaneous skin-conditioning agent, emulsifying surfactant, and aqueous viscosity-increasing agent. Neither conclusion gives the ratio of the two gums in this row.",
+      "plain_language_explanation": "The acacia report covers Acacia Senegal Gum and Acacia Senegal Gum Extract. It does not cover a blend with xanthan gum, and its conclusion was not applied to the whole stored row. Xanthan gum already has its own catalogue row. The plant definition of acacia was not used to mark this blend as not animal-derived.",
+      "safety_information": "The 2026 panel reaffirmed that Acacia Senegal Gum and Acacia Senegal Gum Extract are safe in the present practices of use and concentration described in that assessment. That sentence is limited to those two ingredients. The 2012 panel concluded that xanthan gum is safe in the practices of use and concentration in its own assessment. The ratio of the two gums in this row is unknown, and neither report assesses the finished blend or the stored roll-on. The acacia report also says airbrush use was not supported by the available data. The stored product was not identified as an airbrush product.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final amended report: Acacia Senegal Gum and Acacia Senegal Gum Extract, 12 August 2026",
+          "source_url": "https://www.cir-safety.org/sites/default/files/FAR_AcaciaSenegal_062026.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the reported functions and the conclusion for Acacia Senegal Gum and its extract only. It does not assess xanthan gum or this blend."
+        },
+        {
+          "source_title": "CIR final report: microbial polysaccharide gums, 5 October 2012",
+          "source_url": "https://www.cir-safety.org/sites/default/files/microb092012rep.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the xanthan gum component only. It does not assess acacia gum or the ratio in this stored blend."
+        }
+      ]
+    },
+    {
+      "inci_name": "Butylene Glycol (and) Aqua (and) PPG-26-Buteth-26 (and) PEG-40 Hydrogenated Castor Oil (and) Apigenin (and) Oleanolic Acid (and) Biotinoyl Tripeptide-1 (Procapil)",
+      "common_name": "Procapil blend",
+      "function": "This stored row is one combined entry and was not split. The 1985 CIR abstract reports humectant, emulsifier, plasticizer, and solvent uses for butylene glycol. Decision 2006/257/EC identifies Aqua as water with the function solvent. The 2013 CIR report reports emulsifying or solubilizing surfactant uses for PEG-40 hydrogenated castor oil. No assessment retrieved for this batch assigns a function to PPG-26-Buteth-26, apigenin, oleanolic acid, or biotinoyl tripeptide-1 as used in this row. The trade name Procapil does not establish a function for the whole mixture.",
+      "plain_language_explanation": "Seven names are stored in one row, followed by the parenthetical trade name Procapil. Component sources cover only butylene glycol, Aqua, and PEG-40 hydrogenated castor oil. The single-ingredient rows for butylene glycol and PEG-40 hydrogenated castor oil were not replaced by this blend. The mixture ratio is not stated.",
+      "safety_information": "The 1985 abstract says butylene glycol is safe as presently used in cosmetics and that undiluted butylene glycol irritated human eyes. The 2013 CIR conclusion for PEG-40 hydrogenated castor oil requires non-irritating formulation and flags ethylene oxide and 1,4-dioxane impurities. The Aqua inventory identifies water and is not a safety assessment. No CIR or SCCS opinion was retrieved for PPG-26-Buteth-26, apigenin, oleanolic acid, or biotinoyl tripeptide-1. The ratio of the mixture and the safety of the finished blend were not established, and neither hair product was assessed.",
+      "verification_status": "partially_verified",
+      "sources": [
+        {
+          "source_title": "CIR final report abstract: butylene glycol and related glycols, 1985",
+          "source_url": "https://journals.sagepub.com/doi/10.3109/10915818509078692",
+          "source_type": "published_safety_assessment",
+          "notes": "Journal abstract accessed 2026-12-05. Supports the butylene glycol component only. The full article was not read. It does not assess the rest of this blend."
+        },
+        {
+          "source_title": "Commission Decision 2006/257/EC, cosmetic ingredient inventory entry for Aqua",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006D0257",
+          "source_type": "ingredient_inventory",
+          "notes": "Inventory PDF accessed 2026-12-05. Supports the Aqua name in this blend as water. It is not a safety assessment of the blend."
+        },
+        {
+          "source_title": "CIR final amended report: PEGylated oils, 18 January 2013",
+          "source_url": "https://www.cir-safety.org/sites/default/files/pegoil122012final_faa-final%20for%20posting.pdf",
+          "source_type": "published_safety_assessment",
+          "notes": "Final CIR report accessed 2026-12-05. Supports the PEG-40 hydrogenated castor oil component only. It does not assess apigenin, oleanolic acid, biotinoyl tripeptide-1, PPG-26-Buteth-26, or the finished blend."
+        }
+      ]
+    }
+  ]
+}
