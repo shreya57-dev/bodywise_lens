@@ -30,15 +30,16 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Ingredient research batches 7B, 7C, 7D, 7E, and 7F are stored in Neon. Fifty-two ingredient rows are `partially_verified`. Nine remain `unverified` because no source supported those exact stored names. None is `verified`. Every row is still `unknown` for animal-derived status. Each research script was run twice. The second runs added no duplicate sources. Product links stayed at 113, and brand product-page sources stayed at 113. Total ingredient sources are now 199. This has not been committed.
 - Product catalogue REST API added and tested against Neon: `GET /api/products`, `GET /api/products/:slug`, `GET /api/products/:slug/ingredients`, and `GET /api/categories`. Existing health routes still returned success.
 - React catalogue built and checked in the browser. The home page loaded all six products from the API. Search, category filters, product detail, ingredient order, the missing-image placeholder, unknown/unverified labels, a missing slug, and a 390px layout were exercised.
+- Ingredient intelligence on the product page. Each published ingredient shows its stored name, research fields when present, animal-derived status, verification status, and source links. The ingredients route now returns the current product’s brand source plus independent research sources. Research records were not edited.
 
 ## In progress
 
-- Ingredient research for the 61 stored rows is complete for this phase. Nine rows remain `unverified` on purpose. This has not been committed.
+- Ingredient research for the 61 stored rows is complete for this phase. Nine rows remain `unverified` on purpose.
+- Ingredient intelligence UI is on the product detail page. It has not been committed.
 
 ## Pending milestones
 
 - Product intelligence.
-- Ingredient intelligence.
 - Expectation checker.
 - Suitability checker.
 - AI assistant.
@@ -49,13 +50,13 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-The React catalogue reads the live API. Fifty-two ingredient rows have function, explanation, and safety text from independent sources. Those rows are `partially_verified`. Nine rows remain `unverified` with empty research fields. No row is `verified`.
+The React catalogue reads the live API. The product page shows the published ingredient order and the stored research text. Fifty-two ingredient rows are `partially_verified`. Nine rows remain `unverified` with empty research fields and are labelled not yet researched. No row is `verified`. Animal-derived status is origin not verified on every row.
 
 Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, the Baicapil blend, Lysolecithin (and) Sclerotium Gum (and) Xanthan Gum (and) Pullulan, Saccharide Isomerate, Moringa Oleifera (Moringa) Leaf Extract, and Morus Alba (Mulberry) Extract. The first script run added 18 research sources. The second run added none. The nine approved gaps were left empty: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, the two bead rows, chamomile extract, natural perlite beads, and purified water. Earlier research text was unchanged.
 
 ## Known limitations and risks
 
-- The API exposes health checks and the catalogue routes. Catalogue responses return stored database values only. The 52 researched rows return their stored text. The 9 unverified rows still have null function, explanation, and safety fields.
+- The API exposes health checks and the catalogue routes. Catalogue responses return stored database values only. `GET /api/products/:slug/ingredients` returns the brand source for that product and the independent research sources. It does not return brand pages for other products. The 52 researched rows return their stored text. The 9 unverified rows still have null function, explanation, and safety fields.
 - `GET /api/products?search=` matches both name and description, so a term such as `salicylic` can return more than the product whose name contains that word.
 - `products` has six rows. `ingredients` has 61 rows, `product_ingredients` has 113 rows, and `ingredient_sources` has 199 rows. One hundred thirteen of those sources are brand product pages and record presence only. The other 86 are independent research sources. Research text is ingredient-level and does not assess a finished product. Nine stored names remain unverified: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, both bead rows, chamomile extract, natural perlite beads, and purified water. Moringa leaf extract and mulberry extract have glossary names only. Blend ratios were not established. Combined entries were kept as published.
 - Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null.
@@ -66,4 +67,4 @@ Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, th
 
 ## Next immediate task
 
-Do not start frontend features or another ingredient batch until that work is requested. The nine unverified rows should stay empty unless a source for the exact stored name is found.
+Do not start product comparison, the expectation checker, the suitability checker, or the AI assistant until that work is requested. The nine unverified rows should stay empty unless a source for the exact stored name is found.

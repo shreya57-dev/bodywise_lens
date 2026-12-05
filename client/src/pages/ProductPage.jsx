@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { ApiError, apiGet } from '../api/catalogue.js'
+import IngredientItem from '../components/IngredientItem.jsx'
 import ProductImage from '../components/ProductImage.jsx'
-import { animalLabel, researchLabel, verificationLabel } from '../lib/labels.js'
 
 export default function ProductPage() {
   const { slug } = useParams()
@@ -133,56 +133,20 @@ export default function ProductPage() {
           <section className="detail-section">
             <h2>Published ingredient list</h2>
             <p className="section-note">
-              An ingredient appearing in a published product list only shows that the brand listed
-              it. That presence does not establish safety, or that the product is suitable for a
-              particular person. Unverified means the field has not been checked against an
-              independent source. It does not mean the ingredient is unsafe.
+              An ingredient on a published list shows that the brand listed it. That listing does
+              not establish finished-product safety, effectiveness, concentration, or personal
+              suitability. Partially verified means some statements have a source. It does not mean
+              the ingredient is safe, approved, or fully verified. Not yet researched means no
+              research text is stored. Unverified is the stored check status for that gap. Origin
+              not verified means the animal-derived status is unknown. None of these labels means
+              the ingredient is unsafe.
             </p>
             {ingredients.length === 0 ? (
               <p>No published ingredient list has been recorded for this product.</p>
             ) : (
               <ol className="ingredient-list">
                 {ingredients.map((ingredient) => (
-                  <li key={ingredient.id} className="ingredient-item">
-                    <div className="ingredient-heading">
-                      <span className="order">{ingredient.display_order}</span>
-                      <h3>{ingredient.inci_name}</h3>
-                    </div>
-                    <dl>
-                      <div>
-                        <dt>Common name</dt>
-                        <dd>{researchLabel(ingredient.common_name)}</dd>
-                      </div>
-                      <div>
-                        <dt>Function</dt>
-                        <dd>{researchLabel(ingredient.function)}</dd>
-                      </div>
-                      <div>
-                        <dt>Safety information</dt>
-                        <dd>{researchLabel(ingredient.safety_information)}</dd>
-                      </div>
-                      <div>
-                        <dt>Animal-derived status</dt>
-                        <dd>{animalLabel(ingredient.animal_derived_status)}</dd>
-                      </div>
-                      <div>
-                        <dt>Verification</dt>
-                        <dd>{verificationLabel(ingredient.verification_status)}</dd>
-                      </div>
-                    </dl>
-                    {ingredient.sources?.length > 0 && (
-                      <ul className="source-list">
-                        {ingredient.sources.map((source) => (
-                          <li key={source.id}>
-                            <a href={source.source_url} target="_blank" rel="noreferrer">
-                              {source.source_title || 'Official source'}
-                              <ExternalLink aria-hidden="true" size={14} />
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </li>
+                  <IngredientItem key={ingredient.id} ingredient={ingredient} />
                 ))}
               </ol>
             )}

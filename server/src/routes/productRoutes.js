@@ -144,9 +144,14 @@ router.get('/products/:slug/ingredients', async (req, res) => {
        JOIN ingredients i ON i.id = pi.ingredient_id
        LEFT JOIN ingredient_sources s
          ON s.ingredient_id = i.id
-        AND s.source_url = $2
+        AND (
+          s.source_url = $2
+          OR s.source_type IS DISTINCT FROM 'brand_product_page'
+        )
        WHERE pi.product_id = $1
-       ORDER BY pi.display_order ASC, s.source_title ASC`,
+       ORDER BY pi.display_order ASC,
+         CASE WHEN s.source_type = 'brand_product_page' THEN 0 ELSE 1 END,
+         s.source_title ASC`,
       [product.rows[0].id, product.rows[0].product_url]
     );
 
