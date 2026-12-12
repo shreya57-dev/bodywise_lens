@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import pool from './config/db.js';
+import assistantRoutes from './routes/assistantRoutes.js';
 import productRoutes from './routes/productRoutes.js';
 
 const app = express();
@@ -13,6 +14,7 @@ app.use(
 
 app.use(express.json());
 app.use('/api', productRoutes);
+app.use('/api', assistantRoutes);
 
 app.get('/api/health', (req, res) => {
   res.json({
