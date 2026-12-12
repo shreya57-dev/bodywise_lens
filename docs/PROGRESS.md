@@ -33,6 +33,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Ingredient intelligence on the product page. Each published ingredient shows its stored name, research fields when present, animal-derived status, verification status, and source links. The ingredients route now returns the current product’s brand source plus independent research sources. Research records were not edited.
 - Expectation checker on each product page. It shows the stored brand benefits, usage, and precautions, and states that those results are not independently established. No schema change, no new sources, and no ingredient-research edits.
 - Suitability guidance on each product page. Preferences stay in the page only. Name checks use stored ingredient names. A term inside a longer single name is described as contained in that published entry, not as a separate ingredient or a known amount. Animal-derived status is read as stored. Concerns stay insufficient information. No schema, API, or research-record change.
+- Assistant retrieval foundation. A product slug loads that product, its published ingredient order, that product’s brand source, and independent research sources. Ingredient names in a question can add other stored ingredients without another product’s brand page. Source metadata gets request-local IDs. No model call and no frontend yet.
 
 ## In progress
 
@@ -40,6 +41,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Ingredient intelligence UI is on the product detail page. It has not been committed.
 - The expectation checker is on the product detail page. It has not been committed.
 - Suitability guidance is on the product detail page. It has not been committed.
+- Assistant retrieval is implemented in server services. The model call and assistant interface are not started. This has not been committed.
 
 ## Pending milestones
 
@@ -52,7 +54,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-The React catalogue reads the live API. The product page shows the published ingredient order, the stored research text, an expectation checker, and suitability guidance. The checker repeats the stored brand benefits, usage, and precautions. It does not treat those statements as finished-product proof. Suitability guidance compares preferences typed on the page with stored names and animal-derived status. It does not call a product safe, vegan, or a treatment. Fifty-two ingredient rows are `partially_verified`. Nine rows remain `unverified` with empty research fields and are labelled not yet researched. No row is `verified`. Animal-derived status is origin not verified on every row.
+The React catalogue reads the live API. Assistant retrieval can load one product, its ingredients, and the allowed sources, but it does not call a model. The product page shows the published ingredient order, the stored research text, an expectation checker, and suitability guidance. The checker repeats the stored brand benefits, usage, and precautions. It does not treat those statements as finished-product proof. Suitability guidance compares preferences typed on the page with stored names and animal-derived status. It does not call a product safe, vegan, or a treatment. Fifty-two ingredient rows are `partially_verified`. Nine rows remain `unverified` with empty research fields and are labelled not yet researched. No row is `verified`. Animal-derived status is origin not verified on every row.
 
 Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, the Baicapil blend, Lysolecithin (and) Sclerotium Gum (and) Xanthan Gum (and) Pullulan, Saccharide Isomerate, Moringa Oleifera (Moringa) Leaf Extract, and Morus Alba (Mulberry) Extract. The first script run added 18 research sources. The second run added none. The nine approved gaps were left empty: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, the two bead rows, chamomile extract, natural perlite beads, and purified water. Earlier research text was unchanged.
 
@@ -63,10 +65,10 @@ Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, th
 - `products` has six rows. `ingredients` has 61 rows, `product_ingredients` has 113 rows, and `ingredient_sources` has 199 rows. One hundred thirteen of those sources are brand product pages and record presence only. The other 86 are independent research sources. Research text is ingredient-level and does not assess a finished product. Nine stored names remain unverified: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, both bead rows, chamomile extract, natural perlite beads, and purified water. Moringa leaf extract and mulberry extract have glossary names only. Blend ratios were not established. Combined entries were kept as published.
 - Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null.
 - CORS allows `http://localhost:5173` only. A deployed frontend origin is not configured yet.
-- The React app calls the catalogue API. The expectation checker uses stored product text only. Suitability guidance uses stored ingredient names and animal-derived status on the product page. It does not include the assistant or comparison.
+- The React app calls the catalogue API. The expectation checker uses stored product text only. Suitability guidance uses stored ingredient names and animal-derived status on the product page. Assistant retrieval is server-side only and is not wired to a route or the model. It does not include comparison.
 - AI behaviour, catalogue accuracy, and suitability guidance are undefined. Those features must not present unverified product claims or medical advice.
 - No automated tests or deployment pipeline exist yet.
 
 ## Next immediate task
 
-Do not start product comparison or the AI assistant until that work is requested. The nine unverified rows should stay empty unless a source for the exact stored name is found.
+Do not start the assistant model call, the assistant interface, or product comparison until that work is requested. The nine unverified rows should stay empty unless a source for the exact stored name is found.
