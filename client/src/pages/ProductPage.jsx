@@ -3,6 +3,7 @@ import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { ApiError, apiGet } from '../api/catalogue.js'
 import ExpectationChecker from '../components/ExpectationChecker.jsx'
+import SuitabilityGuidance from '../components/SuitabilityGuidance.jsx'
 import IngredientItem from '../components/IngredientItem.jsx'
 import ProductImage from '../components/ProductImage.jsx'
 
@@ -113,6 +114,8 @@ export default function ProductPage() {
           </article>
 
           <ExpectationChecker product={product} />
+
+          <SuitabilityGuidance productKey={product.slug} ingredients={ingredients} />
 
           <section className="detail-section">
             <h2>Published ingredient list</h2>

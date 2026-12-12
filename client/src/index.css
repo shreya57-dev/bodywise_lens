@@ -370,6 +370,115 @@ h3 {
   border-left-color: var(--muted);
 }
 
+.suitability-form,
+.suitability-results,
+.suitability-group,
+.suitability-term,
+.check-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.suitability-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.suitability-form legend,
+.field {
+  font-size: 0.95rem;
+}
+
+.field,
+.check-row {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.check-row {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  padding: 0.65rem 0.75rem;
+}
+
+.field-hint,
+.suitability-result .section-note {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.suitability-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.button-quiet {
+  background: transparent;
+  color: var(--accent);
+}
+
+.suitability-result {
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--line);
+  border-left-width: 3px;
+  border-radius: 0.85rem;
+  background: var(--bg);
+}
+
+.suitability-result h4 {
+  margin: 0.45rem 0 0.3rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text);
+}
+
+.suitability-result p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.suitability-result .section-note {
+  margin: 0.45rem 0 0;
+}
+
+.suitability-known {
+  border-left-color: #c4a574;
+}
+
+.suitability-potential {
+  border-left-style: dashed;
+  border-left-color: #8a6232;
+}
+
+.suitability-insufficient,
+.suitability-none,
+.suitability-stored {
+  border-left-style: dashed;
+  border-left-color: var(--muted);
+}
+
+.suitability-results > h3,
+.suitability-group > h3 {
+  margin-top: 0.4rem;
+}
+
 .ingredient-list {
   list-style: none;
   margin: 0;
