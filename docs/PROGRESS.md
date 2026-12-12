@@ -11,7 +11,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Backend: Node.js with Express, ES modules
 - Database: Neon PostgreSQL via the `pg` Pool
 - Version control: Git and GitHub
-- AI integration: planned for a later phase
+- AI integration: server-side OpenAI-compatible chat call, with the assistant panel on each product page
 
 ## Completed milestones
 
@@ -34,7 +34,8 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Expectation checker on each product page. It shows the stored brand benefits, usage, and precautions, and states that those results are not independently established. No schema change, no new sources, and no ingredient-research edits.
 - Suitability guidance on each product page. Preferences stay in the page only. Name checks use stored ingredient names. A term inside a longer single name is described as contained in that published entry, not as a separate ingredient or a known amount. Animal-derived status is read as stored. Concerns stay insufficient information. No schema, API, or research-record change.
 - Assistant retrieval foundation. A product slug loads that product, its published ingredient order, that product’s brand source, and independent research sources. Ingredient names in a question can add other stored ingredients without another product’s brand page. Source metadata gets request-local IDs.
-- Assistant model call. `POST /api/assistant` sends the retrieval packet to a configurable OpenAI-compatible chat API. The server keeps only citation IDs from that packet and adds the stored source metadata. The key stays on the server. The assistant interface is not built yet.
+- Assistant model call. `POST /api/assistant` sends the retrieval packet to a configurable OpenAI-compatible chat API. The server keeps only citation IDs from that packet and adds the stored source metadata. The key stays on the server.
+- Customer assistant panel on each product page. Questions stay in page state. Citations are the stored sources returned by the API. The panel says records can be incomplete. No comparison and no conversation storage.
 
 ## In progress
 
@@ -42,7 +43,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 - Ingredient intelligence UI is on the product detail page. It has not been committed.
 - The expectation checker is on the product detail page. It has not been committed.
 - Suitability guidance is on the product detail page. It has not been committed.
-- `POST /api/assistant` calls a configured chat API with the retrieval packet. Citation IDs are checked against that request. The assistant interface is not built. This has not been committed.
+- The product page includes the Bodywise Lens AI Assistant. It posts the current slug, question, and recent turns. This interface has not been committed. Answers stay unavailable until the three assistant variables are set on the server.
 
 ## Pending milestones
 
@@ -55,7 +56,7 @@ Bodywise Lens is an AI-powered product intelligence and decision-support platfor
 
 ## Current development phase
 
-The React catalogue reads the live API. `POST /api/assistant` can call a configured chat model with one product’s retrieval packet. The page does not show an assistant yet. Assistant retrieval can load one product, its ingredients, and the allowed sources. The product page shows the published ingredient order, the stored research text, an expectation checker, and suitability guidance. The checker repeats the stored brand benefits, usage, and precautions. It does not treat those statements as finished-product proof. Suitability guidance compares preferences typed on the page with stored names and animal-derived status. It does not call a product safe, vegan, or a treatment. Fifty-two ingredient rows are `partially_verified`. Nine rows remain `unverified` with empty research fields and are labelled not yet researched. No row is `verified`. Animal-derived status is origin not verified on every row.
+The React catalogue reads the live API. Each product page includes the Bodywise Lens AI Assistant. It sends the current product slug, the question, and recent turns to `POST /api/assistant`. Citations on the page are the stored sources in that response. The server is not configured with an assistant key yet, so the panel reports that the assistant cannot answer. Assistant retrieval can load one product, its ingredients, and the allowed sources. The product page shows the published ingredient order, the stored research text, an expectation checker, and suitability guidance. The checker repeats the stored brand benefits, usage, and precautions. It does not treat those statements as finished-product proof. Suitability guidance compares preferences typed on the page with stored names and animal-derived status. It does not call a product safe, vegan, or a treatment. Fifty-two ingredient rows are `partially_verified`. Nine rows remain `unverified` with empty research fields and are labelled not yet researched. No row is `verified`. Animal-derived status is origin not verified on every row.
 
 Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, the Baicapil blend, Lysolecithin (and) Sclerotium Gum (and) Xanthan Gum (and) Pullulan, Saccharide Isomerate, Moringa Oleifera (Moringa) Leaf Extract, and Morus Alba (Mulberry) Extract. The first script run added 18 research sources. The second run added none. The nine approved gaps were left empty: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, the two bead rows, chamomile extract, natural perlite beads, and purified water. Earlier research text was unchanged.
 
@@ -66,10 +67,10 @@ Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, th
 - `products` has six rows. `ingredients` has 61 rows, `product_ingredients` has 113 rows, and `ingredient_sources` has 199 rows. One hundred thirteen of those sources are brand product pages and record presence only. The other 86 are independent research sources. Research text is ingredient-level and does not assess a finished product. Nine stored names remain unverified: fenugreek seed extract, red clover extract, saw palmetto fruit extract, Acrylate Copolymer, both bead rows, chamomile extract, natural perlite beads, and purified water. Moringa leaf extract and mulberry extract have glossary names only. Blend ratios were not established. Combined entries were kept as published.
 - Benefit text is brand wording from the product pages. It is not recorded as clinical proof. The 6% roll-on title says fragrance free while its published ingredient list includes Perfume. The 4% roll-on has the same title-versus-list conflict. Advanced Hair Growth Serum has no verified product image, so `image_url` is null.
 - CORS allows `http://localhost:5173` only. A deployed frontend origin is not configured yet.
-- The React app calls the catalogue API. The expectation checker uses stored product text only. Suitability guidance uses stored ingredient names and animal-derived status on the product page. `POST /api/assistant` is server-side. The model key is not in the frontend. The page has no assistant panel. It does not include comparison.
+- The React app calls the catalogue API. The expectation checker uses stored product text only. Suitability guidance uses stored ingredient names and animal-derived status on the product page. `POST /api/assistant` is server-side. The model key is not in the frontend or in Vite variables. The product page shows the assistant, and the conversation stays in React state for that page only. It does not include comparison.
 - AI behaviour, catalogue accuracy, and suitability guidance are undefined. Those features must not present unverified product claims or medical advice.
 - No automated tests or deployment pipeline exist yet.
 
 ## Next immediate task
 
-Do not start the assistant interface or product comparison until that work is requested. The assistant route returns 503 until `ASSISTANT_API_KEY`, `ASSISTANT_MODEL`, and `ASSISTANT_BASE_URL` are set on the server. The nine unverified rows should stay empty unless a source for the exact stored name is found.
+Do not start product comparison until that work is requested. The assistant route returns 503 until `ASSISTANT_API_KEY`, `ASSISTANT_MODEL`, and `ASSISTANT_BASE_URL` are set on the server. The nine unverified rows should stay empty unless a source for the exact stored name is found.

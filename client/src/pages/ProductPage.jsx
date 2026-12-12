@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { ApiError, apiGet } from '../api/catalogue.js'
+import AssistantChat from '../components/AssistantChat.jsx'
 import ExpectationChecker from '../components/ExpectationChecker.jsx'
 import SuitabilityGuidance from '../components/SuitabilityGuidance.jsx'
 import IngredientItem from '../components/IngredientItem.jsx'
@@ -116,6 +117,8 @@ export default function ProductPage() {
           <ExpectationChecker product={product} />
 
           <SuitabilityGuidance productKey={product.slug} ingredients={ingredients} />
+
+          <AssistantChat slug={product.slug} ingredients={ingredients} />
 
           <section className="detail-section">
             <h2>Published ingredient list</h2>

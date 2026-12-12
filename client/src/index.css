@@ -49,9 +49,15 @@ button,
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
+input:focus-visible,
+textarea:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 .site {
@@ -617,6 +623,119 @@ h3 {
 
 .back-link {
   margin-bottom: 0.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.assistant-empty,
+.assistant-config {
+  margin: 0 0 0.8rem;
+}
+
+.assistant-config {
+  padding: 0.7rem 0.8rem;
+  border: 1px dashed var(--line);
+  border-radius: 0.8rem;
+  color: var(--muted);
+}
+
+.assistant-log {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+
+.assistant-message {
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+}
+
+.assistant-message h3,
+.assistant-suggestions h3,
+.assistant-message h4 {
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.assistant-message p,
+.assistant-message li {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.assistant-customer {
+  background: var(--accent-soft);
+}
+
+.assistant-reply {
+  background: var(--bg);
+}
+
+.assistant-message ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.assistant-citations {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.assistant-citations a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.assistant-form {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.assistant-form textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  padding: 0.65rem 0.75rem;
+  resize: vertical;
+}
+
+.assistant-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.assistant-suggestions {
+  margin-top: 0.9rem;
+}
+
+.assistant-suggestions .chip {
+  text-align: left;
+  border-radius: 0.9rem;
+  max-width: 100%;
 }
 
 .inline-error {
