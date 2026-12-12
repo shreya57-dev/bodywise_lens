@@ -56,13 +56,13 @@ function animalField(value) {
 }
 
 function limitTurns(turns) {
-  const list = Array.isArray(turns) ? turns : [];
+  const list = Array.isArray(turns) ? turns.filter((turn) => turn && typeof turn === 'object') : [];
   const kept = list.slice(-ASSISTANT_LIMITS.maxTurns);
   return {
     turnsTruncated: list.length > kept.length,
     turns: kept.map((turn) => {
-      const role = turn?.role === 'assistant' ? 'assistant' : 'user';
-      const raw = typeof turn?.text === 'string' ? turn.text : '';
+      const role = turn.role === 'assistant' ? 'assistant' : 'user';
+      const raw = typeof turn.text === 'string' ? turn.text : '';
       const truncated = raw.length > ASSISTANT_LIMITS.maxTurnLength;
       return {
         role,
