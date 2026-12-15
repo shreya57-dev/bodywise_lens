@@ -45,18 +45,58 @@ function safeSourceUrl(value) {
   return ''
 }
 
+function citationIdentity(citation) {
+  const url = safeSourceUrl(citation?.sourceUrl).replace(/\/+$/, '').toLowerCase()
+  const text = (value) => String(value ?? '').replace(/\s+/g, ' ').trim().toLowerCase()
+  return [url, text(citation?.sourceType), text(citation?.sourceTitle), text(citation?.notes)].join('\n')
+}
+
 function citationList(value) {
   if (!Array.isArray(value)) {
     return []
   }
-  return value.filter((citation) => citation && typeof citation === 'object')
+  const seen = new Set()
+  const citations = []
+  for (const citation of value) {
+    if (!citation || typeof citation !== 'object') {
+      continue
+    }
+    const identity = citationIdentity(citation)
+    if (seen.has(identity)) {
+      continue
+    }
+    seen.add(identity)
+    citations.push(citation)
+  }
+  return citations
 }
 
 function unavailableList(value) {
   if (!Array.isArray(value)) {
     return []
   }
-  return value.filter((item) => typeof item === 'string' && item.trim())
+  const seen = new Set()
+  const items = []
+  for (const item of value) {
+    if (typeof item !== 'string') {
+      continue
+    }
+    const text = item.trim()
+    if (!text || seen.has(text)) {
+      continue
+    }
+    seen.add(text)
+    items.push(text)
+  }
+  return items
+}
+
+function gapsBeyondAnswer(answer, gaps) {
+  const spoken = String(answer || '').toLowerCase().replace(/\s+/g, ' ')
+  return gaps.filter((gap) => {
+    const compact = gap.toLowerCase().replace(/\s+/g, ' ')
+    return !spoken.includes(compact.slice(0, Math.min(compact.length, 48)))
+  })
 }
 
 export default function AssistantChat({ slug, ingredients }) {
@@ -170,11 +210,11 @@ export default function AssistantChat({ slug, ingredients }) {
             <article className="assistant-message assistant-reply" key={message.id}>
               <h3>Bodywise Lens AI Assistant</h3>
               <p>{message.text}</p>
-              {message.unavailable.length > 0 && (
+              {gapsBeyondAnswer(message.text, message.unavailable).length > 0 && (
                 <div>
-                  <h4>Not in the records</h4>
+                  <h4>Not confirmed from these records</h4>
                   <ul>
-                    {message.unavailable.map((item) => (
+                    {gapsBeyondAnswer(message.text, message.unavailable).map((item) => (
                       <li key={item}>{item}</li>
                     ))}
                   </ul>
