@@ -75,8 +75,73 @@ Batch 7F, accessed 2026-12-05, updated the Redensyl blend, the Anagain blend, th
 - The assistant rate limit is 10 requests per minute per address. It lives in the server process. A restart clears it. Two running instances do not share it.
 - While the assistant variables are unset, the route returns 503 before it looks up the product. A missing product returns 404 only after the assistant is configured.
 - JSON request bodies are limited to 32kb. Questions are limited to 2000 characters. At most 6 recent turns are kept, and each turn is limited to 1000 characters. Provider replies are limited in size and must be the expected chat JSON.
-- `npm test` uses Node’s built-in test runner. Twenty-five tests passed, including the catalogue routes and the assistant checks. No deployment pipeline exists yet.
+- `npm test` uses Node’s built-in test runner. Twenty-seven tests passed, including the catalogue routes, citation checks, and CORS checks. No deployment pipeline exists yet.
+
+## Batch 13 audit (15 Dec 2026)
+
+No features were added. Research rows were not edited. Counts stayed at 6 products, 61 ingredients, 113 links, and 199 sources. Every stored product and source URL uses `https`. `npm test` passed 25 tests on the working tree. The live catalogue, filters, empty search, missing product, unknown route, and a 390px product page were checked in the browser. Eight live Gemini questions, including one follow-up, returned answers.
+
+### Critical blockers
+
+- `main` does not contain the source-deduplication code. `server/src/services/assistantContext.js` is modified locally and exports `sourceEvidenceIdentity`. The committed tests import that function, so a clean checkout of `main` cannot run the suite, and a deploy of that commit would give duplicate brand-page citation IDs.
+- CORS is fixed to `http://localhost:5173` in `server/src/app.js`. A deployed frontend origin cannot call the API.
+
+### Important improvements
+
+- `POST /api/assistant` is public. The 10-request limit is in memory, per process, and uses `req.ip` without `trust proxy`. A public deploy can spend the Gemini key, and several instances would not share the limit.
+- Ingredient-list links and the official product link are not limited to `http` and `https`. Assistant citations are. No stored URL currently uses another scheme.
+- A sensitive-skin question on the 5% wash said suitability was not stated and did not include the stored patch-test precaution. A follow-up asking for precautions on the hair serum returned age and duration text instead of the precaution.
+- The 4% and 6% roll-on titles say no fragrance or fragrance free, while the published lists include Perfume. The title is shown as stored.
+- There is no frontend test suite and no CI workflow.
+
+### Minor polish
+
+- `client/README.md` is the Vite template. There is no project README, Dockerfile, or host configuration.
+- A 429 response has no `Retry-After` header.
+- Some ingredient explanations use technical source wording, such as “skin bleaching” and “draft CIR”.
+- Advanced Hair Growth Serum has no image. The page shows the existing “No product image” placeholder. At 390px the catalogue and serum page did not overflow.
+
+### Deployment prerequisites
+
+- Commit the local citation-dedup change only after approval, then re-run `npm test` on a clean tree.
+- Read the allowed frontend origin from the environment. Keep `server/.env` untracked. Git history has no `server/.env` and no real API key. The only `AIza` text is the redaction pattern and a fake test value.
+- Keep `DATABASE_URL` and `ASSISTANT_API_KEY` on the server. Build the client with `VITE_API_BASE_URL`. Pin the database SSL mode before a future `pg` upgrade. The pool already sets `rejectUnauthorized: true`.
+- Choose one API instance, or a shared rate-limit store, before the assistant is public.
+
+## Batch 14 critical blockers (15 Dec 2026)
+
+The two critical audit items are fixed in the working tree. Nothing was committed or pushed. `server/.env` was not edited. Research rows and database counts were not changed. The product-count test still sees 6 products, 61 ingredients, 113 links, and 199 sources.
+
+### What changed
+
+- Citation deduplication stays in `server/src/services/assistantContext.js`. `sourceEvidenceIdentity` is exported and used when sources are labeled and when citation IDs are mapped. The same URL, type, title, and notes collapse to one source. A different note or URL stays separate. A presence-only product page is still not cited for an ingredient function or safety answer.
+- CORS reads `CLIENT_ORIGINS` on the server. Several origins can be separated by commas. If the variable is unset or blank, only `http://localhost:5173` is allowed. A browser origin outside that list gets HTTP 403 and no allow-origin header. A request with no Origin header still reaches the API. The variable is not sent to the frontend.
+
+### Files modified
+
+- `server/src/services/assistantContext.js`
+- `server/src/config/clientOrigins.js`
+- `server/src/app.js`
+- `server/.env.example`
+- `server/test/cors.test.js`
+- `docs/PROGRESS.md`
+
+### Tests
+
+`npm test` from `server/`: 27 passed, 0 failed. That includes duplicate brand-page citations collapsing to one source, distinct research URLs staying separate, one shared brand source per product, the local origin being accepted, an unapproved origin returning 403, and a request with no Origin returning 200.
+
+### CORS configuration
+
+Set `CLIENT_ORIGINS` in `server/.env` before a non-local frontend calls the API. Example shape, with no real production domain:
+
+`CLIENT_ORIGINS=http://localhost:5173,https://your-frontend.example`
+
+Restart the API after changing it. Leave the variable unset for local Vite on port 5173. Do not add this variable to the client.
+
+### Remaining concerns
+
+The other audit items are unchanged: the public assistant limit is still in memory, ingredient links are not scheme-checked, some live answers omit a stored precaution, and the fragrance-free titles still disagree with Perfume in the lists. These were not part of this batch. The fixes are not committed.
 
 ## Next immediate task
 
-Do not start product comparison until that work is requested. The assistant route returns 503 until `ASSISTANT_API_KEY`, `ASSISTANT_MODEL`, and `ASSISTANT_BASE_URL` are set on the server. The nine unverified rows should stay empty unless a source for the exact stored name is found. The assistant still cannot prove each sentence against its own source.
+Stop after this batch. Do not commit or push unless asked. Do not start the remaining audit improvements or product comparison. The nine unverified rows should stay empty unless a source for the exact stored name is found.

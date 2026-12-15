@@ -1,15 +1,36 @@
 import express from 'express';
 import cors from 'cors';
+import { readClientOrigins } from './config/clientOrigins.js';
 import pool from './config/db.js';
 import assistantRoutes from './routes/assistantRoutes.js';
 import productRoutes from './routes/productRoutes.js';
 
 const app = express();
 
+app.use((req, res, next) => {
+  const origin = req.headers.origin;
+  if (typeof origin !== 'string' || origin.trim() === '') {
+    return next();
+  }
+  if (readClientOrigins().includes(origin)) {
+    return next();
+  }
+  return res.status(403).json({
+    success: false,
+    message: 'Origin is not allowed',
+  });
+});
+
 app.use(
   cors({
-    origin: 'http://localhost:5173',
-  })
+    origin(origin, callback) {
+      if (!origin || readClientOrigins().includes(origin)) {
+        callback(null, true);
+        return;
+      }
+      callback(null, false);
+    },
+  }),
 );
 
 app.use(express.json({ limit: '32kb' }));

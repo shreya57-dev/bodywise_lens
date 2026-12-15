@@ -23,7 +23,7 @@ Use short paragraphs or a few short lines that start with a dash. Stay well unde
 Only when it helps the question, cover what the product offers, what listed ingredients contribute, and what to know before use. Do not force all three into every answer.
 When you share a benefit from intendedBenefits or another brand_statement, attribute it to Be Bodywise in plain words, such as "Be Bodywise says...". Do not present that wording as an independent result.
 Explain an ingredient's job in everyday language only when its stored function, plain-language field, or an independent source supports it. One short clause is enough to say this describes the ingredient, not a proven result for the finished product.
-For usage or precaution questions, use the published usage and precautions. Do not leave out a stored precaution that the question is about.
+For sensitive skin, irritation, a patch test, shaving, or a precautions question, use the product precautions field, not ingredient safety notes. Include every stored precaution sentence. If that field is empty, say a published precaution is not in the records. Do not add precautions to an unrelated answer.
 Mention a gap only when the question asks for something the packet does not support, such as a finished-product result, personal suitability, vegan status, or an unknown ingredient field. First share the useful stored fact, such as a Be Bodywise description, a published precaution, or an ingredient function. For sensitive skin, include any stored precaution about a patch test, irritation, dryness, or sun sensitivity before saying that personal suitability is not established. For vegan or animal-derived preferences, say that the stored animal-derived status is unknown when that is the recorded value, and do not call the product vegan. Then one constructive sentence, for example "That result is not established from the sources stored in Bodywise Lens." Copy that sentence into unavailable. If the records already answer the question, leave unavailable empty.
 Fields with availability unknown are not known. Do not fill them in.
 Do not invent a benefit, function, concentration, blend ratio, clinical result, or animal-derived status.
@@ -189,6 +189,55 @@ export function validateAssistantModelOutput(parsed, sourceCatalog) {
 
 const PRESENCE_UNSUPPORTED_TOPIC =
   /\b(what does|function|used for|safety|safe|concentration|how much|percentage|animal|vegan|origin)\b/i;
+
+const PRECAUTION_QUESTION =
+  /\b(precaution|precautions|patch[\s-]?test|sensitive|irritat|after[\s-]?shav|shaving)\b/i;
+
+function normalizePrecautionText(value) {
+  return String(value || '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+export function questionAsksForPrecautions(question) {
+  return PRECAUTION_QUESTION.test(String(question || ''));
+}
+
+export function includePublishedPrecautions(data, context) {
+  const question = context?.question?.text || '';
+  if (!questionAsksForPrecautions(question)) {
+    return data;
+  }
+
+  const field = context?.evidence?.product?.precautions;
+  const stored = field?.availability === 'stored' ? String(field.value || '').trim() : '';
+  if (!stored) {
+    const gap = 'A published precaution for this product is not in the Bodywise Lens records.';
+    if (normalizePrecautionText(data.answer).includes(normalizePrecautionText(gap))) {
+      return data;
+    }
+    return {
+      ...data,
+      answer: `${data.answer}\n\n${gap}`.trim(),
+      unavailable: data.unavailable.includes(gap) ? data.unavailable : [...data.unavailable, gap],
+    };
+  }
+
+  const answerText = normalizePrecautionText(data.answer);
+  const sentences = stored
+    .split(/(?<=[.!?])\s+/)
+    .map(normalizePrecautionText)
+    .filter((sentence) => sentence.length >= 24);
+  const covered = sentences.length > 0
+    ? sentences.every((sentence) => answerText.includes(sentence))
+    : answerText.includes(normalizePrecautionText(stored));
+  if (covered) {
+    return data;
+  }
+
+  return {
+    ...data,
+    answer: `Be Bodywise publishes this precaution: ${stored}\n\n${data.answer}`.trim(),
+  };
+}
 
 export function omitIrrelevantCitations(data, question) {
   if (!PRESENCE_UNSUPPORTED_TOPIC.test(String(question || ''))) {
@@ -555,10 +604,10 @@ export async function answerAssistantQuestion(input, dependencies = {}) {
       return { ok: false, status: 'unavailable', message: 'The assistant could not complete the request' };
     }
     const relevant = omitIrrelevantCitations(grounded.data, context.question?.text);
-    if (!needsExplicitGap(context.question?.text, context)) {
-      return { ok: true, data: { ...relevant, unavailable: [] } };
-    }
-    return { ok: true, data: relevant };
+    const cleared = needsExplicitGap(context.question?.text, context)
+      ? relevant
+      : { ...relevant, unavailable: [] };
+    return { ok: true, data: includePublishedPrecautions(cleared, context) };
   } catch (error) {
     logProviderDiagnostic({
       category: error?.name === 'TimeoutError' || error?.name === 'AbortError' ? 'provider_timeout' : 'provider_exception',

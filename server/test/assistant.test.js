@@ -10,6 +10,7 @@ import { readAssistantConfig } from '../src/config/assistant.js';
 import {
   SYSTEM_PROMPT,
   answerAssistantQuestion,
+  includePublishedPrecautions,
   omitIrrelevantCitations,
   reviewGroundedReply,
   sanitizeProviderMessage,
@@ -492,6 +493,123 @@ describe('source identity', { concurrency: 1 }, () => {
     for (const citation of result.data.citations) {
       assert.equal(storedUrls.has(citation.sourceUrl), true);
     }
+  });
+});
+
+describe('published precautions', { concurrency: 1 }, () => {
+  const gap = 'That result is not established from the sources stored in Bodywise Lens.';
+
+  it('keeps the 5% wash patch-test precaution in a sensitive-skin answer', async () => {
+    const question = 'Is this product suitable for sensitive skin?';
+    const context = await buildAssistantContext(
+      { slug: '5-aha-bha-bodywash', question },
+      pool,
+    );
+    assert.equal(context.evidence.product.precautions.availability, 'stored');
+    assert.match(context.evidence.product.precautions.value, /patch test/i);
+    assert.equal(context.evidence.product.precautions.evidenceLevel, undefined);
+    assert.equal(context.evidence.product.precautions.label, 'published_on_product_page');
+
+    const result = await answerAssistantQuestion(
+      { slug: '5-aha-bha-bodywash', question },
+      {
+        db: pool,
+        config,
+        fetchImpl: async () => completion({
+          answer: 'Personal suitability is not established from the sources stored in Bodywise Lens.',
+          citation_ids: [],
+          unavailable: [gap],
+        }),
+      },
+    );
+    assert.equal(result.ok, true);
+    assert.match(result.data.answer, /patch test/i);
+    assert.match(result.data.answer, /sunscreen/i);
+    assert.match(result.data.answer, /not to use the wash on the face/i);
+  });
+
+  it('returns the hair serum precaution, including the missing patch-test note', async () => {
+    const question = 'What precautions should I know?';
+    const context = await buildAssistantContext({ slug: SERUM, question }, pool);
+    assert.match(context.evidence.product.precautions.value, /No separate patch-test instruction/);
+    const result = await answerAssistantQuestion(
+      { slug: SERUM, question },
+      {
+        db: pool,
+        config,
+        fetchImpl: async () => completion({
+          answer: 'Be Bodywise says this serum is for women ages 18 and above.',
+          citation_ids: [],
+          unavailable: [],
+        }),
+      },
+    );
+    assert.equal(result.ok, true);
+    assert.match(result.data.answer, /3 months/);
+    assert.match(result.data.answer, /No separate patch-test instruction/);
+  });
+
+  it('keeps the stored precaution when a follow-up asks for it', async () => {
+    const result = await answerAssistantQuestion(
+      {
+        slug: SERUM,
+        question: 'What precautions should I know before using it?',
+        recentTurns: [
+          { role: 'user', text: 'What ingredients does this product contain?' },
+          { role: 'assistant', text: 'The published list includes Aqua.' },
+        ],
+      },
+      {
+        db: pool,
+        config,
+        fetchImpl: async () => completion({
+          answer: 'The earlier ingredient list is still the published list.',
+          citation_ids: [],
+          unavailable: [],
+        }),
+      },
+    );
+    assert.equal(result.ok, true);
+    assert.match(result.data.answer, /at least 3 months/);
+    assert.match(result.data.answer, /No separate patch-test instruction/);
+  });
+
+  it('does not add precautions to an ingredient question', async () => {
+    const result = await answerAssistantQuestion(
+      { slug: '5-aha-bha-bodywash', question: 'What ingredients does this product contain?' },
+      {
+        db: pool,
+        config,
+        fetchImpl: async () => completion({
+          answer: 'The published ingredient list includes Aqua.',
+          citation_ids: [],
+          unavailable: [],
+        }),
+      },
+    );
+    assert.equal(result.ok, true);
+    assert.equal(/patch test|sunscreen/i.test(result.data.answer), false);
+  });
+
+  it('does not invent a precaution when none is stored', () => {
+    const result = includePublishedPrecautions(
+      {
+        answer: 'I can only use the stored product page.',
+        citation_ids: [],
+        citations: [],
+        unavailable: [],
+      },
+      {
+        question: { text: 'What precautions should I know?' },
+        evidence: {
+          product: {
+            precautions: { value: null, availability: 'unknown', label: 'published_on_product_page' },
+          },
+        },
+      },
+    );
+    assert.match(result.answer, /not in the Bodywise Lens records/);
+    assert.equal(/patch test|sunscreen|irritation/i.test(result.answer), false);
   });
 });
 

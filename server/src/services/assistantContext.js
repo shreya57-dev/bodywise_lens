@@ -75,12 +75,44 @@ function limitTurns(turns) {
   };
 }
 
-function labelIngredient(ingredient, { namedInQuestion, sourceIds }) {
+export function sourceEvidenceIdentity(source) {
+  return [
+    normalizeSourceUrl(source?.sourceUrl),
+    normalizeSourceText(source?.sourceType),
+    normalizeSourceText(source?.sourceTitle),
+    normalizeSourceText(source?.notes),
+  ].join('\n');
+}
+
+function normalizeSourceText(value) {
+  return String(value ?? '').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+
+function normalizeSourceUrl(value) {
+  const text = String(value ?? '').trim();
+  if (!text) {
+    return '';
+  }
+  try {
+    const url = new URL(text);
+    const path = url.pathname.replace(/\/+$/, '') || '/';
+    return `${url.protocol.toLowerCase()}//${url.host.toLowerCase()}${path}${url.search}`;
+  } catch {
+    return text.replace(/\/+$/, '').toLowerCase();
+  }
+}
+
+function labelIngredient(ingredient, { namedInQuestion, registry }) {
   const sources = ingredient.sources.map((source) => {
-    const sourceId = `S${sourceIds.next}`;
-    sourceIds.next += 1;
+    const identity = sourceEvidenceIdentity(source);
+    const existing = registry.byIdentity.get(identity);
+    if (existing) {
+      return existing;
+    }
+    const sourceId = `S${registry.next}`;
+    registry.next += 1;
     const brandSource = source.sourceType === 'brand_product_page';
-    return {
+    const labeled = {
       sourceId,
       sourceRowId: source.sourceRowId,
       ingredientId: ingredient.id,
@@ -94,6 +126,9 @@ function labelIngredient(ingredient, { namedInQuestion, sourceIds }) {
       evidenceLevel: brandSource ? 'product_page_presence' : 'ingredient_level',
       appliesToFinishedProduct: false,
     };
+    registry.byIdentity.set(identity, labeled);
+    registry.catalog.push(labeled);
+    return labeled;
   });
 
   return {
@@ -156,24 +191,22 @@ export async function buildAssistantContext(input, db) {
   );
   const namedIds = new Set(named.map((row) => row.id));
 
-  const sourceIds = { next: 1 };
+  const registry = { next: 1, byIdentity: new Map(), catalog: [] };
   const labeled = [];
-  const sourceCatalog = [];
 
   for (const ingredient of productIngredients) {
     const packed = labelIngredient(ingredient, {
       namedInQuestion: namedIds.has(ingredient.id) || containsStoredName(questionText, ingredient),
-      sourceIds,
+      registry,
     });
     labeled.push(packed.ingredient);
-    sourceCatalog.push(...packed.sources);
   }
 
   for (const ingredient of namedRows) {
-    const packed = labelIngredient(ingredient, { namedInQuestion: true, sourceIds });
+    const packed = labelIngredient(ingredient, { namedInQuestion: true, registry });
     labeled.push(packed.ingredient);
-    sourceCatalog.push(...packed.sources);
   }
+  const sourceCatalog = registry.catalog;
 
   const turns = limitTurns(input?.recentTurns);
 
