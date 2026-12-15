@@ -7,7 +7,7 @@ const MAX_MODEL_CONTENT_CHARS = 8000;
 const MAX_ANSWER_CHARS = 4000;
 const MAX_UNAVAILABLE_ITEMS = 8;
 const MAX_UNAVAILABLE_ITEM_CHARS = 500;
-const MAX_CITATION_IDS = 12;
+const MAX_CITATION_IDS = 80;
 const SOURCE_ID_PATTERN = /^S[1-9][0-9]*$/;
 const GAP_TOPIC =
   /\b(pigment|carcinogen|cancer|vegan|hypoallergenic|hypo-allergenic|safe|safety|effectiveness|effective|medical|diagnos|treatment|cure|treat|proven|origin|animal)\b/i;
@@ -94,32 +94,40 @@ function stripUrls(answer) {
     .trim();
 }
 
+function rejectOutput(reason) {
+  return { ok: false, reason };
+}
+
 export function validateAssistantModelOutput(parsed, sourceCatalog) {
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-    return { ok: false };
+    return rejectOutput('malformed_output');
   }
 
   if (typeof parsed.answer !== 'string' || parsed.answer.trim() === '') {
-    return { ok: false };
+    return rejectOutput('empty_answer');
   }
 
   if (!Array.isArray(parsed.citation_ids) || !Array.isArray(parsed.unavailable)) {
-    return { ok: false };
+    return rejectOutput('malformed_output');
   }
 
-  if (parsed.citation_ids.length > MAX_CITATION_IDS || parsed.unavailable.length > MAX_UNAVAILABLE_ITEMS) {
-    return { ok: false };
+  if (parsed.citation_ids.length > MAX_CITATION_IDS) {
+    return rejectOutput('citation_limit');
+  }
+
+  if (parsed.unavailable.length > MAX_UNAVAILABLE_ITEMS) {
+    return rejectOutput('unavailable_limit');
   }
 
   const answer = stripUrls(parsed.answer);
   if (answer === '' || answer.length > MAX_ANSWER_CHARS) {
-    return { ok: false };
+    return rejectOutput('empty_answer');
   }
 
   const unavailable = [];
   for (const item of parsed.unavailable) {
     if (typeof item !== 'string' || item.trim().length > MAX_UNAVAILABLE_ITEM_CHARS) {
-      return { ok: false };
+      return rejectOutput('unavailable_item');
     }
     const text = stripUrls(item.trim());
     if (text) {
@@ -131,8 +139,14 @@ export function validateAssistantModelOutput(parsed, sourceCatalog) {
   const citationIds = [];
   const citations = [];
   for (const id of parsed.citation_ids) {
-    if (typeof id !== 'string' || !SOURCE_ID_PATTERN.test(id) || !byId.has(id) || citationIds.includes(id)) {
-      return { ok: false };
+    if (typeof id !== 'string' || !SOURCE_ID_PATTERN.test(id)) {
+      return rejectOutput('malformed_citation');
+    }
+    if (!byId.has(id)) {
+      return rejectOutput('unknown_citation');
+    }
+    if (citationIds.includes(id)) {
+      return rejectOutput('repeated_citation');
     }
     citationIds.push(id);
     const source = byId.get(id);
@@ -229,14 +243,14 @@ function needsExplicitGap(question, context) {
 
 export function reviewGroundedReply(data, context) {
   if (hasProhibitedClaim(data.answer)) {
-    return { ok: false };
+    return rejectOutput('prohibited_claim');
   }
 
   const question = context?.question?.text || '';
   if (needsExplicitGap(question, context)) {
     const combined = `${data.answer}\n${data.unavailable.join('\n')}`;
     if (data.unavailable.length === 0 || !GAP_ACKNOWLEDGEMENT.test(combined)) {
-      return { ok: false };
+      return rejectOutput('missing_gap');
     }
   }
 
@@ -289,6 +303,65 @@ async function readLimitedText(response, maxChars) {
   return { ok: true, text };
 }
 
+export function sanitizeProviderMessage(message, secret = '') {
+  let text = String(message || '');
+  if (secret) {
+    text = text.split(secret).join('[redacted]');
+  }
+  return text
+    .replace(/Bearer\s+\S+/gi, 'Bearer [redacted]')
+    .replace(/AIza[0-9A-Za-z\-_]{10,}/g, '[redacted]')
+    .replace(/(api[_-]?key|key|token|password)=([^&\s]+)/gi, '$1=[redacted]')
+    .replace(/postgres(?:ql)?:\/\/\S+/gi, '[redacted]')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 300);
+}
+
+function providerEnvelope(parsed) {
+  return Array.isArray(parsed) ? parsed[0] : parsed;
+}
+
+function readProviderError(parsed) {
+  const error = providerEnvelope(parsed)?.error;
+  if (!error || typeof error !== 'object') {
+    return { code: null, message: '' };
+  }
+  const code = error.status ?? error.code ?? null;
+  return {
+    code: typeof code === 'string' || typeof code === 'number' ? String(code).slice(0, 64) : null,
+    message: typeof error.message === 'string' ? error.message : '',
+  };
+}
+
+function messageText(content) {
+  if (typeof content === 'string') {
+    return content;
+  }
+  if (!Array.isArray(content)) {
+    return null;
+  }
+  const parts = content.map((part) => {
+    if (typeof part === 'string') {
+      return part;
+    }
+    if (part && typeof part.text === 'string') {
+      return part.text;
+    }
+    return '';
+  });
+  return parts.join('');
+}
+
+function logProviderDiagnostic(diagnostic) {
+  console.error('Assistant provider failed:', JSON.stringify({
+    category: diagnostic.category,
+    httpStatus: diagnostic.httpStatus ?? null,
+    providerCode: diagnostic.providerCode ?? null,
+    providerMessage: diagnostic.providerMessage || '',
+  }));
+}
+
 async function requestCompletion(config, packet, fetchImpl, timeoutMs) {
   const response = await fetchImpl(`${config.baseUrl}/chat/completions`, {
     method: 'POST',
@@ -307,29 +380,71 @@ async function requestCompletion(config, packet, fetchImpl, timeoutMs) {
     signal: AbortSignal.timeout(timeoutMs),
   });
 
-  if (!response.ok) {
-    return { ok: false };
-  }
-
   const limited = await readLimitedText(response, MAX_PROVIDER_RESPONSE_CHARS);
   if (!limited.ok) {
-    return { ok: false };
+    return {
+      ok: false,
+      diagnostic: {
+        category: 'provider_response_too_large',
+        httpStatus: response.status,
+        providerCode: null,
+        providerMessage: '',
+      },
+    };
   }
 
-  let body;
+  let parsed;
   try {
-    body = JSON.parse(limited.text);
+    parsed = JSON.parse(limited.text);
   } catch {
-    return { ok: false };
+    return {
+      ok: false,
+      diagnostic: {
+        category: response.ok ? 'provider_malformed_json' : 'provider_http',
+        httpStatus: response.status,
+        providerCode: null,
+        providerMessage: '',
+      },
+    };
   }
 
-  if (!body || typeof body !== 'object' || !Array.isArray(body.choices) || body.choices.length === 0) {
-    return { ok: false };
+  if (!response.ok) {
+    const providerError = readProviderError(parsed);
+    return {
+      ok: false,
+      diagnostic: {
+        category: 'provider_http',
+        httpStatus: response.status,
+        providerCode: providerError.code,
+        providerMessage: sanitizeProviderMessage(providerError.message, config.apiKey),
+      },
+    };
   }
 
-  const content = body.choices[0]?.message?.content;
-  if (typeof content !== 'string' || content.length === 0 || content.length > MAX_MODEL_CONTENT_CHARS) {
-    return { ok: false };
+  const envelope = providerEnvelope(parsed);
+  const content = messageText(envelope?.choices?.[0]?.message?.content);
+  if (!envelope || typeof envelope !== 'object' || !Array.isArray(envelope.choices) || envelope.choices.length === 0 || content == null) {
+    return {
+      ok: false,
+      diagnostic: {
+        category: 'provider_unexpected_shape',
+        httpStatus: response.status,
+        providerCode: null,
+        providerMessage: '',
+      },
+    };
+  }
+
+  if (content.length === 0 || content.length > MAX_MODEL_CONTENT_CHARS) {
+    return {
+      ok: false,
+      diagnostic: {
+        category: 'provider_unexpected_shape',
+        httpStatus: response.status,
+        providerCode: null,
+        providerMessage: content.length === 0 ? 'empty_content' : 'content_limit',
+      },
+    };
   }
 
   return { ok: true, content };
@@ -387,19 +502,37 @@ export async function answerAssistantQuestion(input, dependencies = {}) {
       dependencies.timeoutMs ?? REQUEST_TIMEOUT_MS,
     );
     if (!completion.ok) {
+      logProviderDiagnostic(completion.diagnostic);
       return { ok: false, status: 'unavailable', message: 'The assistant could not complete the request' };
     }
     const validated = validateAssistantModelOutput(parseModelContent(completion.content), context.sourceCatalog);
     if (!validated.ok) {
+      logProviderDiagnostic({
+        category: 'model_output_rejected',
+        httpStatus: 200,
+        providerCode: null,
+        providerMessage: validated.reason,
+      });
       return { ok: false, status: 'unavailable', message: 'The assistant could not complete the request' };
     }
     const grounded = reviewGroundedReply(validated.data, context);
     if (!grounded.ok) {
+      logProviderDiagnostic({
+        category: 'grounding_rejected',
+        httpStatus: 200,
+        providerCode: null,
+        providerMessage: grounded.reason,
+      });
       return { ok: false, status: 'unavailable', message: 'The assistant could not complete the request' };
     }
     return { ok: true, data: grounded.data };
   } catch (error) {
-    console.error('Assistant provider failed:', publicErrorCode(error));
+    logProviderDiagnostic({
+      category: error?.name === 'TimeoutError' || error?.name === 'AbortError' ? 'provider_timeout' : 'provider_exception',
+      httpStatus: null,
+      providerCode: publicErrorCode(error),
+      providerMessage: '',
+    });
     return { ok: false, status: 'unavailable', message: 'The assistant could not complete the request' };
   }
 }

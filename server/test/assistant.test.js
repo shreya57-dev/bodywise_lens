@@ -9,6 +9,7 @@ import { buildAssistantContext } from '../src/services/assistantContext.js';
 import {
   answerAssistantQuestion,
   reviewGroundedReply,
+  sanitizeProviderMessage,
   validateAssistantModelOutput,
 } from '../src/services/assistantService.js';
 
@@ -362,6 +363,111 @@ describe('request protections', { concurrency: 1 }, () => {
     assert.equal(oversized.status, 'unavailable');
     assert.equal(malformed.status, 'unavailable');
     assert.equal(timeout.message, 'The assistant could not complete the request');
+  });
+
+  it('logs sanitized provider diagnostics and reads Gemini response shapes', async () => {
+    const logs = [];
+    const original = console.error;
+    console.error = (...parts) => {
+      logs.push(parts.map((part) => String(part)).join(' '));
+    };
+    const secret = 'test-key';
+    try {
+      const httpError = await answerAssistantQuestion(
+        { slug: SERUM, question: 'What ingredients does this product contain?' },
+        {
+          db: pool,
+          config,
+          fetchImpl: async () => ({
+            ok: false,
+            status: 400,
+            async text() {
+              return JSON.stringify([
+                {
+                  error: {
+                    code: 400,
+                    status: 'INVALID_ARGUMENT',
+                    message: `API key not valid. Bearer ${secret}-value. key=AIzaSySECRETKEY1234567890`,
+                  },
+                },
+              ]);
+            },
+          }),
+        },
+      );
+      const line = logs.join('\n');
+      assert.equal(httpError.ok, false);
+      assert.equal(httpError.message, 'The assistant could not complete the request');
+      assert.match(line, /"category":"provider_http"/);
+      assert.match(line, /"httpStatus":400/);
+      assert.match(line, /"providerCode":"INVALID_ARGUMENT"/);
+      assert.match(line, /API key not valid/);
+      assert.equal(line.includes('AIzaSySECRETKEY1234567890'), false);
+      assert.equal(line.includes(`Bearer ${secret}`), false);
+      assert.equal(line.includes('Authorization'), false);
+
+      logs.length = 0;
+      const cited = await answerAssistantQuestion(
+        { slug: SERUM, question: 'What ingredients does this product contain?' },
+        {
+          db: pool,
+          config,
+          fetchImpl: async () => ({
+            ok: true,
+            status: 200,
+            async text() {
+              return JSON.stringify({
+                choices: [
+                  {
+                    message: {
+                      content: JSON.stringify({
+                        answer: 'The published ingredient list includes Aqua.',
+                        citation_ids: Array.from({ length: 81 }, () => 'S1'),
+                        unavailable: [],
+                      }),
+                    },
+                  },
+                ],
+              });
+            },
+          }),
+        },
+      );
+      assert.equal(cited.ok, false);
+      assert.match(logs.join('\n'), /"category":"model_output_rejected"/);
+      assert.match(logs.join('\n'), /citation_limit/);
+
+      const parts = await answerAssistantQuestion(
+        { slug: SERUM, question: 'What ingredients does this product contain?' },
+        {
+          db: pool,
+          config,
+          fetchImpl: async () => ({
+            ok: true,
+            status: 200,
+            async text() {
+              return JSON.stringify({
+                choices: [
+                  {
+                    message: {
+                      content: [
+                        { type: 'text', text: '{"answer":"The published ingredient list includes Aqua.",' },
+                        { type: 'text', text: '"citation_ids":["S1"],"unavailable":[]}' },
+                      ],
+                    },
+                  },
+                ],
+              });
+            },
+          }),
+        },
+      );
+      assert.equal(parts.ok, true);
+      assert.equal(parts.data.citations[0].sourceUrl.startsWith('https://'), true);
+      assert.equal(sanitizeProviderMessage(`key=${secret}`, secret).includes(secret), false);
+    } finally {
+      console.error = original;
+    }
   });
 
   it('logs a database failure without credentials', async () => {
